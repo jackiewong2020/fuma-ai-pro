@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FUMA AI — The Commercial AI Phone That Runs Your Calls, Content & Sales 24/7</title>
-  <meta name="description" content="Dedicated Commercial AI Desk & Growth Phone. Physical side AI push-to-talk key, 24/7 missed-call receptionist, native anti-ban multi-account studio, $0 monthly SaaS rent." />
-  <meta name="theme-color" content="#0a101a" />
+  <title>FUMA AI — The Commercial AI Phone That Runs Your Calls, Content &amp; Sales 24/7</title>
+  <meta name="description" content="Dedicated Commercial AI Desk &amp; Growth Phone. Physical side AI push-to-talk key, 24/7 missed-call receptionist, native anti-ban multi-account studio, $0 monthly SaaS rent." />
+  <meta name="theme-color" content="#080d16" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Lato:wght@400;700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -20,7 +20,21 @@
     <div class="container-xl header-inner">
       <a class="brand-lockup" href="#top" aria-label="FUMA AI Home">
         <span class="brand-icon" aria-hidden="true">
-          <img src="./assets/images/fuma-mark.png" alt="" />
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="fumaMarkGrad" x1="6" y1="4" x2="34" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#6bc2ff" />
+                <stop offset="52%" stop-color="#0080ec" />
+                <stop offset="100%" stop-color="#00419e" />
+              </linearGradient>
+            </defs>
+            <path d="M12 35V16.5C12 10.7 16.7 6 22.5 6H34C34 10.4 30.4 14 26 14H20V18.5H29.5C29.5 22.6 26.1 26 22 26H19.5V29C19.5 32.3 16.8 35 13.5 35H12Z" fill="url(#fumaMarkGrad)" />
+            <path d="M15.5 30V16.2C15.5 12.6 18.4 9.7 22 9.7H29.5" stroke="#d8eeff" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M15.5 22.2H24.5" stroke="#d8eeff" stroke-width="1.6" stroke-linecap="round" />
+            <circle cx="30" cy="9.7" r="1.9" fill="#d8eeff" />
+            <circle cx="25" cy="22.2" r="1.8" fill="#d8eeff" />
+            <circle cx="15.5" cy="30.5" r="1.6" fill="#8ad2ff" />
+          </svg>
         </span>
         <span class="brand-wordmark">
           <span>Fuma <span class="brand-ai-blue">AI</span></span>
@@ -33,35 +47,36 @@
         <a href="#highlights" data-i18n="nav_highlights">Highlights</a>
         <a href="#hardware" data-i18n="nav_hardware">Hardware</a>
         <a href="#technologies" data-i18n="nav_tech">Technologies</a>
+        <a href="#proof" data-i18n="nav_proof">Field Proof</a>
         <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
-        <button class="btn-pill btn-mint nav-mobile-cta" type="button" data-open-modal="call" data-i18n="nav_cta">
+        <button class="btn-pill btn-primary nav-mobile-cta" type="button" data-open-modal="call" data-i18n="nav_cta">
           Try 30s AI Call
         </button>
       </nav>
 
       <div class="header-actions">
         <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch Language">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
           </svg>
           <span id="langLabel">English</span>
         </button>
 
-        <button class="btn-pill btn-pill-sm btn-mint" type="button" data-open-modal="call" data-i18n="nav_cta">
+        <button class="btn-pill btn-pill-sm btn-primary" type="button" data-open-modal="call" data-i18n="nav_cta">
           Try 30s AI Call
         </button>
 
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light or dark theme" title="Toggle theme">
-          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
           </svg>
-          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
           </svg>
         </button>
 
         <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/>
           </svg>
         </button>
@@ -76,7 +91,7 @@
     <section class="hero-section">
       <div class="container-lg">
         <h1 class="hero-headline">
-          <span class="hero-line-mint" data-i18n="hero_line1">The Commercial AI Phone</span>
+          <span class="hero-line-accent" data-i18n="hero_line1">The Commercial AI Phone</span>
           <span data-i18n="hero_line2">One Dedicated Device Running Your Calls, Content &amp; Sales 24/7</span>
         </h1>
 
@@ -85,24 +100,42 @@
         </p>
 
         <div class="hero-ctas">
-          <button class="btn-pill btn-mint" type="button" data-open-modal="call">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <button class="btn-pill btn-primary" type="button" data-open-modal="call">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
             </svg>
             <span data-i18n="hero_cta_primary">Test 30s Live AI Call</span>
           </button>
 
-          <a class="btn-pill btn-mint" href="#pricing">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <a class="btn-pill btn-secondary" href="#pricing">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="6" y="2.5" width="12" height="19" rx="2.5"/><circle cx="12" cy="17.5" r="1"/>
             </svg>
             <span data-i18n="hero_cta_secondary">Order F1 PRO · $599</span>
           </a>
         </div>
 
-        <p class="hero-meta-note tabular" data-i18n="hero_meta">
-          6.38" 16:10 Wide Screen · Independent Side AI Key · 20,000 Credits Included · English · Mandarin · Malay
-        </p>
+        <div class="hero-trust-strip tabular" aria-label="Key Verified Specs">
+          <div class="trust-metric">
+            <strong>44.83%</strong>
+            <span data-i18n="trust_1">Verified Retail Pickup</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-metric">
+            <strong>0.48s</strong>
+            <span data-i18n="trust_2">Voice Latency</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-metric">
+            <strong>6.38" 16:10</strong>
+            <span data-i18n="trust_3">Physical AI Hardware</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-metric">
+            <strong>$0 / mo</strong>
+            <span data-i18n="trust_4">Platform SaaS Rent</span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -121,21 +154,21 @@
 
         <div class="demo-browser-shell">
           <div class="demo-topbar">
-            <div class="traffic-lights" aria-hidden="true">
-              <span class="tl-r"></span><span class="tl-y"></span><span class="tl-g"></span>
+            <div class="demo-os-brand">
+              <span class="os-chip">F1 PRO OS 16</span>
+              <span class="os-hw-meta tabular" data-i18n="demo_hw_bar">Dual-SIM 4G LTE · Real Baseband</span>
             </div>
-            <div class="demo-url-pill">fuma-ai.com / f1-pro-os</div>
             <div class="demo-live-status tabular">
-              <span class="pulse-dot"></span>
-              <span data-i18n="demo_live_badge">online · 480ms voice</span>
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="demo_live_badge">Voice Engine · 480ms</span>
             </div>
           </div>
 
           <div class="demo-body">
             <aside class="demo-sidebar" id="demoSidebar" aria-label="FUMA Active Agents">
               <div class="demo-search-box">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                <span data-i18n="demo_search">Search FUMA agents...</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <span data-i18n="demo_search">Active FUMA Agents</span>
               </div>
               <button class="agent-thread-item is-active" type="button" data-demo="receptionist">
                 <span class="agent-avatar">AI</span>
@@ -182,7 +215,7 @@
                 <span class="agent-thread-meta">
                   <span class="agent-thread-top">
                     <span class="agent-thread-name" data-i18n="thread_5_name">Push-to-Talk Key</span>
-                    <span class="agent-thread-time" data-i18n="thread_now">Now</span>
+                    <span class="agent-thread-time" data-i18n="thread_now">Live</span>
                   </span>
                   <span class="agent-thread-sub" data-i18n="thread_5_sub">Hold side key to brief FUMA</span>
                 </span>
@@ -195,7 +228,7 @@
                   <div class="demo-canvas-title" id="demoCanvasTitle">24/7 Missed-Call AI Receptionist</div>
                   <div class="demo-canvas-sub" id="demoCanvasSub">Answers every after-hours call in English, Mandarin or Malay</div>
                 </div>
-                <span class="tonal-badge tabular" id="demoLatencyPill">480ms · Compliant</span>
+                <span class="tonal-badge tabular" id="demoLatencyPill">480ms · Inbound Legal</span>
               </div>
 
               <div class="demo-feed" id="demoFeed"></div>
@@ -205,7 +238,7 @@
                 <div class="demo-composer">
                   <span class="demo-composer-text" id="demoComposerPrompt">Hold side AI key to brief FUMA</span>
                   <button class="demo-play-btn" id="demoReplayBtn" type="button">
-                    <span>▶</span>
+                    <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><polygon points="2,1 11,6 2,11"/></svg>
                     <span data-i18n="demo_play_btn">Replay flow</span>
                   </button>
                 </div>
@@ -213,12 +246,14 @@
             </div>
 
             <div class="demo-phone-dock">
-              <div class="phone-hardware-frame">
-                <img id="demoPhoneImg" src="./assets/images/teamily-desk-reception.jpg" alt="FUMA F1 PRO Commercial AI Phone" />
-                <span class="physical-ai-key-indicator" title="Side Physical AI Push-to-Talk Key"></span>
+              <div class="phone-hardware-frame" id="phoneHardwareFrame">
+                <img id="demoPhoneImg" src="./assets/images/fuma-blue-desk-reception.jpg" alt="FUMA F1 PRO Commercial AI Phone" />
+                <span class="physical-ai-key-indicator" id="sideKeyIndicator" title="Side Physical AI Push-to-Talk Key"></span>
               </div>
               <button class="ptt-interactive-btn" id="pttHoldBtn" type="button">
-                <span class="pulse-dot"></span>
+                <span class="voice-eq" id="pttEq" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                </span>
                 <span data-i18n="ptt_btn_label">Press Side AI Key (Demo)</span>
               </button>
               <p class="dock-caption" data-i18n="dock_caption">Dedicated desk hardware. Never touches your personal iPhone or SIM.</p>
@@ -229,7 +264,7 @@
     </section>
 
     <!-- ====================================================================
-         4. Product Highlights (5 Alternating Zig-Zag Interactive Chapters)
+         4. Product Highlights (5 Full-Bleed Alternating Editorial Chapters)
          ==================================================================== -->
     <section class="highlights-section" id="highlights">
       <div class="container-xl">
@@ -245,12 +280,12 @@
     </section>
 
     <!-- ====================================================================
-         5. Hardware Craft Studio (Collapsing Icon-to-Pill Tabs + Dark Trio)
+         5. Hardware Craft Studio (Unified Sapphire Suite + Vector Blueprint)
          ==================================================================== -->
     <section class="hardware-section" id="hardware">
       <div class="container-lg">
-        <div class="section-header-center" style="margin-bottom: 38px;">
-          <h2 class="section-h2" data-i18n-html="hw_title">Engineered as a <span class="mint-text">Commercial Appliance</span> for Your Front Desk</h2>
+        <div class="section-header-center section-header-tight">
+          <h2 class="section-h2" data-i18n-html="hw_title">Engineered as a <span class="accent-text">Commercial Appliance</span> for Your Front Desk</h2>
           <p class="section-sub" data-i18n="hw_sub">
             Inspired by commercial POS reliability—not fragile consumer AI gadgets. Wide 16:10 canvas, real dual-SIM 4G silicon, and a dedicated tactile side AI key.
           </p>
@@ -258,24 +293,24 @@
 
         <div class="sync-tablist" id="hardwareTabs" role="tablist">
           <button class="sync-tab is-active" type="button" data-hw="finishes">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18"/></svg>
             <span class="tab-label" data-i18n="hw_tab_finishes">3 Executive Finishes</span>
           </button>
           <button class="sync-tab" type="button" data-hw="display">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="3"/><line x1="8" y1="8" x2="16" y2="8"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><line x1="8" y1="8" x2="16" y2="8"/></svg>
             <span class="tab-label" data-i18n="hw_tab_display">6.38" 16:10 Wide Screen</span>
           </button>
           <button class="sync-tab" type="button" data-hw="aikey">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
             <span class="tab-label" data-i18n="hw_tab_aikey">Independent Side AI Key</span>
           </button>
           <button class="sync-tab" type="button" data-hw="power">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="18" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="18" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/></svg>
             <span class="tab-label" data-i18n="hw_tab_power">50MP + 4600mAh Endurance</span>
           </button>
           <button class="sync-tab" type="button" data-hw="specs">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
-            <span class="tab-label" data-i18n="hw_tab_specs">Full Specs &amp; Dimensions</span>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+            <span class="tab-label" data-i18n="hw_tab_specs">Full Specs &amp; Blueprint</span>
           </button>
         </div>
 
@@ -287,19 +322,19 @@
             <div class="color-swatches" id="colorSwatches">
               <button class="swatch-btn is-active" type="button" data-color="trio">
                 <span class="swatch-dot" style="background:linear-gradient(135deg,#e9e3d5 33%,#1c201e 33% 66%,#9d2432 66%)"></span>
-                <span data-i18n="color_trio">All 3 Trio · 棚拍全景</span>
+                <span data-i18n="color_trio">All 3 Trio · Studio</span>
               </button>
               <button class="swatch-btn" type="button" data-color="obsidian">
                 <span class="swatch-dot" style="background:#1c201e"></span>
-                <span data-i18n="color_obsidian">Obsidian · 岩黑</span>
+                <span data-i18n="color_obsidian">Obsidian</span>
               </button>
               <button class="swatch-btn" type="button" data-color="ivory">
                 <span class="swatch-dot" style="background:#e9e3d5"></span>
-                <span data-i18n="color_ivory">Ivory · 鎏白</span>
+                <span data-i18n="color_ivory">Ivory</span>
               </button>
               <button class="swatch-btn" type="button" data-color="crimson">
                 <span class="swatch-dot" style="background:#9d2432"></span>
-                <span data-i18n="color_crimson">Crimson · 嫣红</span>
+                <span data-i18n="color_crimson">Crimson</span>
               </button>
             </div>
 
@@ -307,19 +342,20 @@
           </div>
 
           <div class="hardware-visual-frame is-full-bleed" id="hwVisualFrame">
-            <img id="hwStageImg" src="./assets/images/teamily-trio-dark-studio.jpg" alt="FUMA F1 PRO Hardware Studio View" />
+            <img id="hwStageImg" src="./assets/images/fuma-blue-trio-dark.jpg" alt="FUMA F1 PRO Hardware Studio View" />
+            <div class="hw-blueprint-wrap" id="hwBlueprintStage" hidden></div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         6. Key Technologies (Luminous SVG Flowchart + 3x2 Conic Bento Grid)
+         6. Key Technologies (Circuit Architecture + 3x2 Conic Bento Grid)
          ==================================================================== -->
     <section class="tech-section" id="technologies">
       <div class="container-lg">
-        <div class="section-header-center" style="margin-bottom: 48px;">
-          <h2 class="section-h2" data-i18n-html="tech_title">Key <span class="mint-text">Technologies</span></h2>
+        <div class="section-header-center section-header-mid">
+          <h2 class="section-h2" data-i18n-html="tech_title">Key <span class="accent-text">Technologies</span></h2>
           <p class="section-sub" data-i18n="tech_sub">
             Hardware baseband isolation meets sub-second multilingual voice AI, compliance guardrails, and native CRM handoff.
           </p>
@@ -328,9 +364,9 @@
         <div class="arch-card">
           <div class="arch-flow">
             <div class="arch-device-rail">
-              <span class="tonal-badge" style="margin:0; font-size:11px;">F1 PRO OS</span>
-              <img src="./assets/images/color-obsidian.png" alt="FUMA F1 PRO Device Node" />
-              <div style="font-size:12px; color:var(--text-secondary); font-weight:700;" data-i18n="arch_rail_label">Dedicated Desk Terminal</div>
+              <span class="tonal-badge arch-rail-badge">F1 PRO OS</span>
+              <img src="./assets/images/color-obsidian.png" alt="FUMA F1 PRO Device Node" loading="lazy" />
+              <div class="arch-rail-caption" data-i18n="arch_rail_label">Dedicated Desk Terminal</div>
             </div>
 
             <div class="arch-layers">
@@ -355,30 +391,28 @@
                 </div>
               </div>
 
-              <!-- Luminous SVG Circuit Bridge (Perception -> Brain) -->
               <svg class="arch-svg-bridge" viewBox="0 0 800 36" preserveAspectRatio="none" aria-hidden="true">
                 <path d="M 200 0 C 200 22, 400 14, 400 36" />
                 <path d="M 600 0 C 600 22, 400 14, 400 36" />
-                <circle cx="400" cy="33" r="3.5" fill="var(--mint-brand)" />
+                <circle cx="400" cy="33" r="3.5" fill="var(--brand-primary)" />
               </svg>
 
               <div class="arch-node is-highlight">
                 <div class="arch-node-title" data-i18n="arch_brain_title">FUMA Commercial Agent Brain</div>
-                <div style="font-size:13px; color:var(--text-secondary);" data-i18n="arch_brain_sub">
+                <div class="arch-brain-copy" data-i18n="arch_brain_sub">
                   Routes every inbound call, WhatsApp inquiry, and daily video script across specialized commercial agents—zero code, zero dashboard fatigue.
                 </div>
               </div>
 
-              <!-- Luminous SVG Circuit Bridge (Brain -> 4 Specialist Agents) -->
               <svg class="arch-svg-bridge" viewBox="0 0 800 36" preserveAspectRatio="none" aria-hidden="true">
                 <path d="M 400 0 C 400 18, 100 12, 100 36" />
                 <path d="M 400 0 C 400 18, 300 14, 300 36" />
                 <path d="M 400 0 C 400 18, 500 14, 500 36" />
                 <path d="M 400 0 C 400 18, 700 12, 700 36" />
-                <circle cx="100" cy="33" r="3" fill="var(--mint-headline)" />
-                <circle cx="300" cy="33" r="3" fill="var(--mint-headline)" />
-                <circle cx="500" cy="33" r="3" fill="var(--mint-headline)" />
-                <circle cx="700" cy="33" r="3" fill="var(--mint-headline)" />
+                <circle cx="100" cy="33" r="3" fill="var(--brand-sky)" />
+                <circle cx="300" cy="33" r="3" fill="var(--brand-sky)" />
+                <circle cx="500" cy="33" r="3" fill="var(--brand-sky)" />
+                <circle cx="700" cy="33" r="3" fill="var(--brand-sky)" />
               </svg>
 
               <div class="arch-agents-row">
@@ -401,21 +435,20 @@
               </div>
 
               <div class="arch-connector-bar" data-i18n="arch_loop">
-                ↻ Continuous Self-Improving Playbook Loop · Webhook Sync to WhatsApp / GoHighLevel / HubSpot
+                Continuous Self-Improving Playbook Loop · Webhook Sync to WhatsApp / GoHighLevel / HubSpot
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 3x2 Rotating Conic-Shimmer Bento Grid (100% Bilingual Telemetry) -->
         <div class="bento-grid">
           <article class="bento-card">
             <div class="bento-inner">
               <div class="bento-micro-ui tabular">
-                <div class="bento-bar-row"><span data-i18n="bm_1_a">FUMA F1 PRO</span><span class="mint-text" data-i18n="bm_1_b">$0 / mo SaaS</span></div>
+                <div class="bento-bar-row"><span data-i18n="bm_1_a">FUMA F1 PRO</span><span class="accent-text" data-i18n="bm_1_b">$0 / mo SaaS</span></div>
                 <div class="bento-progress"><span style="width:22%"></span></div>
-                <div class="bento-bar-row" style="color:var(--text-tertiary)"><span data-i18n="bm_1_c">Voice SaaS + CRM Stack</span><span data-i18n="bm_1_d">$497–$1,500 / mo</span></div>
-                <div class="bento-progress"><span style="width:94%; background:#3f4f66"></span></div>
+                <div class="bento-bar-row bento-muted"><span data-i18n="bm_1_c">Voice SaaS + CRM Stack</span><span data-i18n="bm_1_d">$497–$1.5k/mo</span></div>
+                <div class="bento-progress"><span style="width:94%; background:#415674"></span></div>
               </div>
               <div>
                 <h3 data-i18n="bento_1_t">Zero Monthly SaaS Rent</h3>
@@ -427,9 +460,9 @@
           <article class="bento-card">
             <div class="bento-inner">
               <div class="bento-micro-ui">
-                <div class="bento-bar-row"><span data-i18n="bm_2_a">AI Disclosure Toggle</span><span class="mint-text" data-i18n="bm_2_on">ENABLED</span></div>
-                <div class="bento-bar-row"><span data-i18n="bm_2_b">Opt-In Consent Log</span><span class="mint-text" data-i18n="bm_2_ver">VERIFIED</span></div>
-                <div class="bento-bar-row"><span data-i18n="bm_2_c">Cloud Region</span><span class="mint-text">AWS SG / US</span></div>
+                <div class="bento-bar-row"><span data-i18n="bm_2_a">AI Disclosure Toggle</span><span class="accent-text" data-i18n="bm_2_on">ENABLED</span></div>
+                <div class="bento-bar-row"><span data-i18n="bm_2_b">Opt-In Consent Log</span><span class="accent-text" data-i18n="bm_2_ver">VERIFIED</span></div>
+                <div class="bento-bar-row"><span data-i18n="bm_2_c">Cloud Region</span><span class="accent-text">AWS SG / US</span></div>
               </div>
               <div>
                 <h3 data-i18n="bento_2_t">Compliance-First by Design</h3>
@@ -445,7 +478,7 @@
                   <span class="arch-mini-chip" data-i18n="bm_3_a">Dual-SIM 4G LTE</span>
                   <span class="arch-mini-chip" data-i18n="bm_3_b">Real Physical Sensors</span>
                   <span class="arch-mini-chip" data-i18n="bm_3_c">Zhuoyi Multi-Open</span>
-                  <span class="arch-mini-chip" style="color:var(--mint-headline)" data-i18n="bm_3_d">0% Emulator Risk</span>
+                  <span class="arch-mini-chip chip-accent" data-i18n="bm_3_d">0% Emulator Risk</span>
                 </div>
               </div>
               <div>
@@ -458,9 +491,9 @@
           <article class="bento-card">
             <div class="bento-inner">
               <div class="bento-micro-ui tabular">
-                <div class="bento-bar-row"><span data-i18n="bm_4_a">Step 1 · Wi-Fi or SIM</span><span class="mint-text" data-i18n="bm_4_t1">2 min</span></div>
-                <div class="bento-bar-row"><span data-i18n="bm_4_b">Step 2 · Call Forward</span><span class="mint-text" data-i18n="bm_4_t2">3 min</span></div>
-                <div class="bento-bar-row"><span data-i18n="bm_4_c">Step 3 · Pick Playbook</span><span class="mint-text" data-i18n="bm_4_t3">Live</span></div>
+                <div class="bento-bar-row"><span data-i18n="bm_4_a">Step 1 · Wi-Fi or SIM</span><span class="accent-text" data-i18n="bm_4_t1">2 min</span></div>
+                <div class="bento-bar-row"><span data-i18n="bm_4_b">Step 2 · Call Forward</span><span class="accent-text" data-i18n="bm_4_t2">3 min</span></div>
+                <div class="bento-bar-row"><span data-i18n="bm_4_c">Step 3 · Pick Playbook</span><span class="accent-text" data-i18n="bm_4_t3">Live</span></div>
               </div>
               <div>
                 <h3 data-i18n="bento_4_t">10-Minute Zero-Code Launch</h3>
@@ -489,9 +522,9 @@
           <article class="bento-card">
             <div class="bento-inner">
               <div class="bento-micro-ui tabular">
-                <div class="bento-bar-row"><span data-i18n="bm_6_a">Real Store Pickup Rate</span><span class="mint-text">44.83%</span></div>
+                <div class="bento-bar-row"><span data-i18n="bm_6_a">Real Store Pickup Rate</span><span class="accent-text">44.83%</span></div>
                 <div class="bento-progress"><span style="width:82%"></span></div>
-                <div class="bento-bar-row" style="color:var(--text-tertiary)"><span data-i18n="bm_6_b">Cost per Qualified Lead</span><span data-i18n="bm_6_c">~$0.67 / ¥5</span></div>
+                <div class="bento-bar-row bento-muted"><span data-i18n="bm_6_b">Cost per Qualified Lead</span><span data-i18n="bm_6_c">~$0.67 / ¥5</span></div>
               </div>
               <div>
                 <h3 data-i18n="bento_6_t">Turns an Intern into a Closer</h3>
@@ -504,12 +537,86 @@
     </section>
 
     <!-- ====================================================================
-         7. Global Footprint High-Res Dotted Map (100% Bilingual Pins)
+         7. NEW: Verified Field Proof & 3-Way Comparison Matrix
+         ==================================================================== -->
+    <section class="proof-section" id="proof">
+      <div class="container-xl">
+        <div class="section-header-center section-header-mid">
+          <h2 class="section-h2" data-i18n-html="proof_title">Verified Field Proof. <span class="accent-text">Zero SaaS Bloat.</span></h2>
+          <p class="section-sub" data-i18n="proof_sub">
+            Audited numbers from a live Shenzhen flagship storefront—plus an honest side-by-side comparison against monthly voice SaaS stacks and virtual cloud phones.
+          </p>
+        </div>
+
+        <div class="proof-split-grid">
+          <article class="proof-audit-card">
+            <div class="proof-card-head">
+              <div>
+                <span class="tonal-badge" data-i18n="proof_badge">LIVE STORE AUDIT · DEC 7, 2026</span>
+                <h3 data-i18n="proof_store_title">Shenzhen OCT Harbour Flagship Store</h3>
+                <p data-i18n="proof_store_sub">Operated by 2 regular front-desk staff running daily Xiaohongshu/Douyin posts and 3–5km local outreach.</p>
+              </div>
+            </div>
+
+            <div class="proof-kpi-grid tabular">
+              <div class="proof-kpi">
+                <strong>1,459</strong>
+                <span data-i18n="pk_1">Calls Completed</span>
+              </div>
+              <div class="proof-kpi">
+                <strong>44.83%</strong>
+                <span data-i18n="pk_2">Pickup Rate (654)</span>
+              </div>
+              <div class="proof-kpi">
+                <strong>21</strong>
+                <span data-i18n="pk_3">AI-Qualified Hot Leads</span>
+              </div>
+              <div class="proof-kpi">
+                <strong>~$14</strong>
+                <span data-i18n="pk_4">Total Credit Spend (~¥98)</span>
+              </div>
+            </div>
+
+            <blockquote class="proof-quote">
+              <p data-i18n="proof_quote_text">
+                “Every business owner needs a sales agent like this—through real-time AI sales coaching, it turns an ordinary intern into a top-performing closer.”
+              </p>
+              <footer data-i18n="proof_quote_author">
+                — Jiawei · Verified Enterprise Buyer · Dec 4, 2026
+              </footer>
+            </blockquote>
+          </article>
+
+          <article class="compare-table-card">
+            <div class="compare-head">
+              <h3 data-i18n="cmp_title">Why Merchants Switch to Dedicated Hardware</h3>
+              <p data-i18n="cmp_sub">Full Year-1 ownership economics compared head-to-head.</p>
+            </div>
+            <div class="compare-table-scroll">
+              <table class="compare-table tabular">
+                <thead>
+                  <tr>
+                    <th data-i18n="cmp_col_metric">Criteria</th>
+                    <th class="col-fuma" data-i18n="cmp_col_fuma">FUMA F1 PRO</th>
+                    <th data-i18n="cmp_col_saas">Voice SaaS</th>
+                    <th data-i18n="cmp_col_cloud">Cloud Phones</th>
+                  </tr>
+                </thead>
+                <tbody id="compareTableBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. Global Footprint High-Res Dotted Map
          ==================================================================== -->
     <section class="global-section" id="global">
       <div class="container-xl">
-        <div class="section-header-center" style="margin-bottom: 34px;">
-          <h2 class="section-h2" data-i18n-html="map_title"><span class="mint-text">Global Footprint</span> Built for Local Merchants &amp; Agencies</h2>
+        <div class="section-header-center section-header-tight">
+          <h2 class="section-h2" data-i18n-html="map_title"><span class="accent-text">Global Footprint</span> Built for Local Merchants &amp; Agencies</h2>
           <p class="section-sub" data-i18n="map_sub">
             Shipping directly from Shenzhen with multilingual voice packs and regional compliance playbooks across Southeast Asia, North America, Europe, and Australia.
           </p>
@@ -519,36 +626,36 @@
           <svg class="world-map-svg" id="dottedWorldMap" viewBox="0 0 1000 440" role="img" aria-label="Global FUMA AI Deployment Map"></svg>
 
           <span class="map-pin-badge" style="left:11%; top:34%;">
-            <span class="pulse-dot"></span><span data-i18n="pin_la">Los Angeles · Inbound AI Live</span>
+            <span class="status-dot" aria-hidden="true"></span><span data-i18n="pin_la">Los Angeles · Inbound AI Live</span>
           </span>
           <span class="map-pin-badge" style="left:43%; top:21%;">
-            <span class="pulse-dot"></span><span data-i18n="pin_ldn">London · GHL Agency Node</span>
+            <span class="status-dot" aria-hidden="true"></span><span data-i18n="pin_ldn">London · GHL Agency Node</span>
           </span>
           <span class="map-pin-badge" style="left:70%; top:41%;">
-            <span class="pulse-dot"></span><span data-i18n="pin_sz">Shenzhen · 44.83% Verified Pilot</span>
+            <span class="status-dot" aria-hidden="true"></span><span data-i18n="pin_sz">Shenzhen · 44.83% Verified Pilot</span>
           </span>
           <span class="map-pin-badge" style="left:64%; top:58%;">
-            <span class="pulse-dot"></span><span data-i18n="pin_sg">KL &amp; Singapore · WhatsApp AI Hub</span>
+            <span class="status-dot" aria-hidden="true"></span><span data-i18n="pin_sg">KL &amp; Singapore · WhatsApp AI Hub</span>
           </span>
           <span class="map-pin-badge" style="left:76%; top:76%;">
-            <span class="pulse-dot"></span><span data-i18n="pin_syd">Sydney · Bilingual Desk Active</span>
+            <span class="status-dot" aria-hidden="true"></span><span data-i18n="pin_syd">Sydney · Bilingual Desk Active</span>
           </span>
         </div>
 
         <div class="wave-summary-grid">
           <div class="wave-card">
             <span class="wave-label" data-i18n="w1_lbl">WAVE 1 · READY NOW</span>
-            <h4 data-i18n="w1_t">Southeast Asia &amp; Cross-Border Fleets</h4>
+            <h3 data-i18n="w1_t">Southeast Asia &amp; Cross-Border Fleets</h3>
             <p data-i18n="w1_d">Instant English/Mandarin/Malay WhatsApp &amp; TikTok Shop matrix growth across Malaysia, Singapore, Australia, and global e-commerce teams.</p>
           </div>
           <div class="wave-card">
             <span class="wave-label" data-i18n="w2_lbl">WAVE 2 · LOCALIZED</span>
-            <h4 data-i18n="w2_t">High-Volume Local Service Storefronts</h4>
+            <h3 data-i18n="w2_t">High-Volume Local Service Storefronts</h3>
             <p data-i18n="w2_d">Clinics, medspas, restaurants, auto shops, and real estate desks converting 100% of missed after-hours calls into booked appointments.</p>
           </div>
           <div class="wave-card">
             <span class="wave-label" data-i18n="w3_lbl">WAVE 3 · B2B2B SCALE</span>
-            <h4 data-i18n="w3_t">North America &amp; UK AI Agencies</h4>
+            <h3 data-i18n="w3_t">North America &amp; UK AI Agencies</h3>
             <p data-i18n="w3_d">Turnkey hardware-in-a-box for GoHighLevel &amp; SMMA agencies: $420 wholesale + 30% lifetime recurring credit revenue share.</p>
           </div>
         </div>
@@ -556,58 +663,85 @@
     </section>
 
     <!-- ====================================================================
-         8. Product Film Showcase
+         9. Product Film Showcase (Uncropped 9:16 Vertical Cinema Stage)
          ==================================================================== -->
     <section class="film-section" id="film">
       <div class="container-lg">
-        <div class="section-header-center" style="margin-bottom: 30px;">
-          <h2 class="section-h2" data-i18n-html="film_title">See <span class="mint-text">FUMA F1 PRO</span> in Real Action</h2>
+        <div class="section-header-center section-header-tight">
+          <h2 class="section-h2" data-i18n-html="film_title">See <span class="accent-text">FUMA F1 PRO</span> in Real Action</h2>
           <p class="section-sub" data-i18n="film_sub">
-            Watch the official commercial film or switch directly to raw multi-device field footage.
+            Watch the uncropped vertical 1080p commercial film or jump straight into raw multi-device field footage.
           </p>
         </div>
 
-        <div class="video-switch-pills">
-          <button class="mode-pill is-active" type="button" data-video="flagship" data-i18n="vid_flagship">Official Commercial Film (41s · Narrated)</button>
-          <button class="mode-pill" type="button" data-video="matrix" data-i18n="vid_matrix">Raw Multi-Device Live Operation Footage</button>
-        </div>
+        <div class="film-cinema-grid">
+          <div class="film-phone-stage">
+            <div class="film-vertical-bezel">
+              <video id="mainFilmVideo" controls playsinline preload="metadata" poster="./assets/images/fuma-film-poster-vertical.jpg">
+                <source src="./assets/videos/fuma-promo-flagship.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
 
-        <div class="film-frame">
-          <video id="mainFilmVideo" controls playsinline preload="metadata" poster="./assets/images/fuma-brand-poster.jpg">
-            <source src="./assets/videos/fuma-promo-flagship.mp4" type="video/mp4" />
-          </video>
-        </div>
+          <div class="film-control-column">
+            <div class="film-playlist" id="filmPlaylist">
+              <button class="film-track-card is-active" type="button" data-video="flagship">
+                <div class="film-track-meta">
+                  <span class="film-duration tabular">0:41 · 1080p</span>
+                  <strong data-i18n="vid_flagship">Official Commercial Film (Narrated)</strong>
+                  <p data-i18n="vid_flagship_desc">Complete hardware walkthrough, side physical AI key trigger, and 24/7 commercial workflow.</p>
+                </div>
+              </button>
+              <button class="film-track-card" type="button" data-video="matrix">
+                <div class="film-track-meta">
+                  <span class="film-duration tabular">2:20 · LIVE</span>
+                  <strong data-i18n="vid_matrix">Raw Multi-Device Field Footage</strong>
+                  <p data-i18n="vid_matrix_desc">Unedited multi-unit live operation demonstrating physical matrix stability and automated publishing.</p>
+                </div>
+              </button>
+            </div>
 
-        <div class="film-caption-wrap">
-          <p data-i18n="film_caption">
-            Want to hear the voice latency yourself? Request a live 30-second test call from a real FUMA F1 PRO unit directly to your phone.
-          </p>
-          <button class="btn-pill btn-mint" type="button" data-open-modal="call" data-i18n="film_cta">
-            Book a 15-Min Live Demo →
-          </button>
+            <div class="film-chapters-card">
+              <div class="film-chapters-head" data-i18n="film_ch_head">Jump to Highlight Moments</div>
+              <div class="film-chapters-list tabular" id="filmChapters">
+                <button class="chapter-seek-btn" type="button" data-seek="0"><span>0:00</span><em data-i18n="ch_1">Physical Hardware &amp; Side AI Key</em></button>
+                <button class="chapter-seek-btn" type="button" data-seek="10"><span>0:10</span><em data-i18n="ch_2">24/7 AI Receptionist &amp; Call Recovery</em></button>
+                <button class="chapter-seek-btn" type="button" data-seek="22"><span>0:22</span><em data-i18n="ch_3">Content Studio &amp; Native Multi-Open</em></button>
+                <button class="chapter-seek-btn" type="button" data-seek="32"><span>0:32</span><em data-i18n="ch_4">One-Time Hardware Ownership Math</em></button>
+              </div>
+            </div>
+
+            <div class="film-cta-box">
+              <p data-i18n="film_caption">
+                Want to hear the voice latency yourself? Request a live 30-second test call from a real FUMA F1 PRO unit directly to your phone.
+              </p>
+              <button class="btn-pill btn-primary" type="button" data-open-modal="call" data-i18n="film_cta">
+                Book a 15-Min Live Demo →
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         9. Interactive ROI Calculator + Ownership Pricing + Agency Unboxing
+         10. Interactive ROI Calculator + Pricing + Sapphire Agency Unboxing
          ==================================================================== -->
     <section class="pricing-section" id="pricing">
       <div class="container-xl">
-        <div class="section-header-center" style="margin-bottom: 30px;">
-          <h2 class="section-h2" data-i18n-html="price_title">Own Your AI Phone. Pay <span class="mint-text">Zero Monthly Rent.</span></h2>
+        <div class="section-header-center section-header-tight">
+          <h2 class="section-h2" data-i18n-html="price_title">Own Your AI Phone. Pay <span class="accent-text">Zero Monthly Rent.</span></h2>
           <p class="section-sub" data-i18n="price_sub">
             Calculate your exact first-year payback below—then pick your hardware tier with pre-loaded credits and zero subscription traps.
           </p>
         </div>
 
-        <!-- Interactive B2B ROI & Fleet Savings Calculator -->
         <div class="roi-calc-card">
           <div class="roi-calc-top">
             <h3 data-i18n="roi_title">Interactive Payback &amp; Savings Calculator</h3>
-            <div style="display:flex; gap:8px; flex-wrap:wrap;" id="roiModeBtns">
-              <button class="mode-pill is-active" style="height:34px; font-size:12.5px;" type="button" data-roi="calls" data-i18n="roi_tab_calls">Missed-Call Recovery</button>
-              <button class="mode-pill" style="height:34px; font-size:12.5px;" type="button" data-roi="fleet" data-i18n="roi_tab_fleet">Cloud-Phone Fleet Math</button>
+            <div class="roi-mode-switch" id="roiModeBtns">
+              <button class="mode-pill mode-pill-sm is-active" type="button" data-roi="calls" data-i18n="roi_tab_calls">Missed-Call Recovery</button>
+              <button class="mode-pill mode-pill-sm" type="button" data-roi="fleet" data-i18n="roi_tab_fleet">Cloud-Phone Fleet Math</button>
             </div>
           </div>
 
@@ -657,10 +791,10 @@
 
         <div class="pricing-grid" id="pricingGrid"></div>
 
-        <!-- Agency Hardware-in-a-Box Bespoke Executive Unboxing Showcase -->
+        <!-- Sapphire-Navy Agency Hardware-in-a-Box Executive Unboxing Showcase -->
         <div class="agency-unbox-banner">
           <div class="agency-unbox-media">
-            <img src="./assets/images/teamily-agency-unboxing.jpg" alt="FUMA F1 PRO Executive Agency Presentation Box" loading="lazy" />
+            <img src="./assets/images/fuma-blue-unboxing-agency.jpg" alt="FUMA F1 PRO Executive Agency Presentation Box" loading="lazy" />
           </div>
           <div class="agency-unbox-copy">
             <span class="price-badge" data-i18n="unbox_badge">HARDWARE-IN-A-BOX · FOR AGENCIES</span>
@@ -668,7 +802,7 @@
             <p data-i18n="unbox_desc">
               Stop losing retainers when local businesses forget to log into GoHighLevel. Place a boxed FUMA F1 PRO on their front desk—you earn $420 wholesale margin upfront plus 30% lifetime credit revenue share.
             </p>
-            <button class="btn-pill btn-mint" type="button" data-open-modal="agency" data-i18n="unbox_cta">
+            <button class="btn-pill btn-primary" type="button" data-open-modal="agency" data-i18n="unbox_cta">
               Request $450 Refundable Demo Unit →
             </button>
           </div>
@@ -677,20 +811,20 @@
     </section>
 
     <!-- ====================================================================
-         10. Bottom Conversion Banner Card
+         11. Bottom Conversion Banner Card
          ==================================================================== -->
     <section class="cta-banner-section">
       <div class="container-md">
         <div class="cta-banner-card">
-          <h2 data-i18n-html="final_h2">Your 24/7 AI sales team is <span class="mint-text">one press away.</span></h2>
+          <h2 data-i18n-html="final_h2">Your 24/7 AI sales team is <span class="accent-text">one press away.</span></h2>
           <p data-i18n="final_sub">
             Stop losing leads to unanswered calls and overpriced SaaS subscriptions. Put FUMA F1 PRO on your desk and hear it close its first lead today.
           </p>
-          <div class="hero-ctas" style="margin-top: 28px;">
-            <button class="btn-pill btn-mint" type="button" data-open-modal="call" data-i18n="final_cta1">
+          <div class="hero-ctas cta-banner-actions">
+            <button class="btn-pill btn-primary" type="button" data-open-modal="call" data-i18n="final_cta1">
               Test 30s Live AI Call
             </button>
-            <button class="btn-pill btn-dark-pill" type="button" data-open-modal="agency" data-i18n="final_cta2">
+            <button class="btn-pill btn-secondary" type="button" data-open-modal="agency" data-i18n="final_cta2">
               Apply as Agency Partner
             </button>
           </div>
@@ -703,7 +837,7 @@
   </main>
 
   <!-- ======================================================================
-       Clean Multi-Column Footer (100% Bilingual)
+       Clean Multi-Column Footer
        ====================================================================== -->
   <footer class="site-footer">
     <div class="container-xl">
@@ -711,7 +845,14 @@
         <div>
           <a class="brand-lockup" href="#top">
             <span class="brand-icon" aria-hidden="true">
-              <img src="./assets/images/fuma-mark.png" alt="" />
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 35V16.5C12 10.7 16.7 6 22.5 6H34C34 10.4 30.4 14 26 14H20V18.5H29.5C29.5 22.6 26.1 26 22 26H19.5V29C19.5 32.3 16.8 35 13.5 35H12Z" fill="url(#fumaMarkGrad)" />
+                <path d="M15.5 30V16.2C15.5 12.6 18.4 9.7 22 9.7H29.5" stroke="#d8eeff" stroke-width="1.6" stroke-linecap="round" />
+                <path d="M15.5 22.2H24.5" stroke="#d8eeff" stroke-width="1.6" stroke-linecap="round" />
+                <circle cx="30" cy="9.7" r="1.9" fill="#d8eeff" />
+                <circle cx="25" cy="22.2" r="1.8" fill="#d8eeff" />
+                <circle cx="15.5" cy="30.5" r="1.6" fill="#8ad2ff" />
+              </svg>
             </span>
             <span class="brand-wordmark"><span>Fuma <span class="brand-ai-blue">AI</span></span></span>
           </a>
@@ -721,7 +862,7 @@
         </div>
 
         <div class="footer-col">
-          <h5 data-i18n="ft_c1">Product</h5>
+          <div class="footer-col-title" data-i18n="ft_c1">Product</div>
           <ul>
             <li><a href="#demo" data-i18n="nav_demo">Live Demo</a></li>
             <li><a href="#highlights" data-i18n="nav_highlights">Highlights</a></li>
@@ -731,17 +872,17 @@
         </div>
 
         <div class="footer-col">
-          <h5 data-i18n="ft_c2">Solutions</h5>
+          <div class="footer-col-title" data-i18n="ft_c2">Solutions</div>
           <ul>
             <li><a href="#highlights" data-i18n="ft_s1">24/7 Missed-Call Reception</a></li>
             <li><a href="#highlights" data-i18n="ft_s2">Cross-Border TikTok Matrix</a></li>
             <li><a href="#global" data-i18n="ft_s3">SMMA &amp; GHL Agencies</a></li>
-            <li><a href="#film" data-i18n="ft_s4">Verified Retail Case</a></li>
+            <li><a href="#proof" data-i18n="ft_s4">Verified Retail Case</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h5 data-i18n="ft_c3">Compliance</h5>
+          <div class="footer-col-title" data-i18n="ft_c3">Compliance</div>
           <ul>
             <li><a href="#technologies" data-i18n="ft_p1">TCPA &amp; Opt-In Guard</a></li>
             <li><a href="#technologies" data-i18n="ft_p2">PDPA / DNC Ready</a></li>
@@ -751,7 +892,7 @@
         </div>
 
         <div class="footer-col">
-          <h5 data-i18n="ft_c4">Contact</h5>
+          <div class="footer-col-title" data-i18n="ft_c4">Contact</div>
           <ul>
             <li><a href="tel:17132000011" data-i18n="ft_hotline">Hotline: 171 3200 0011</a></li>
             <li><a href="https://fuma-ai.com/" target="_blank" rel="noopener">fuma-ai.com</a></li>
@@ -795,18 +936,18 @@
           <input class="form-input" id="fContact" type="text" required placeholder="+60 / +65 / +1 / WeChat / Email" />
         </div>
 
-        <button class="btn-pill btn-mint" type="submit" style="width:100%; margin-top:6px;" data-i18n="form_submit">
+        <button class="btn-pill btn-primary btn-full" type="submit" data-i18n="form_submit">
           Trigger My 30s Live Demo →
         </button>
       </form>
 
       <div class="modal-success" id="modalSuccess">
-        <div style="font-size:18px; font-weight:800; color:var(--mint-headline); margin-bottom:6px;" data-i18n="form_ok_title">Demo Request Queued!</div>
-        <p style="margin:0 0 12px; font-size:13.5px; color:var(--text-secondary);" id="modalSuccessSummary"></p>
-        <div style="font-family:var(--font-mono); font-size:13px; color:var(--text-primary);" data-i18n-html="form_hotline_box">Direct Hotline / WeChat: <strong>171 3200 0011</strong></div>
+        <div class="modal-ok-title" data-i18n="form_ok_title">Demo Request Queued!</div>
+        <p class="modal-ok-sub" id="modalSuccessSummary"></p>
+        <div class="modal-hotline-mono" data-i18n-html="form_hotline_box">Direct Hotline / WeChat: <strong>171 3200 0011</strong></div>
         <div class="modal-action-row">
-          <button class="btn-pill btn-pill-sm btn-mint" id="copyHotlineBtn" type="button" data-i18n="btn_copy_hotline">Copy 171 3200 0011</button>
-          <a class="btn-pill btn-pill-sm btn-dark-pill" id="whatsappDeepLink" href="#" target="_blank" rel="noopener" data-i18n="btn_open_wa">Open WhatsApp Brief →</a>
+          <button class="btn-pill btn-pill-sm btn-primary" id="copyHotlineBtn" type="button" data-i18n="btn_copy_hotline">Copy 171 3200 0011</button>
+          <a class="btn-pill btn-pill-sm btn-secondary" id="whatsappDeepLink" href="#" target="_blank" rel="noopener" data-i18n="btn_open_wa">Open WhatsApp Brief →</a>
         </div>
       </div>
     </div>

@@ -1,7 +1,7 @@
 /* ==========================================================================
-   FUMA AI — Teamily Edition Interactive Runtime (Pass 1 + Pass 2 Refined)
-   Zero dependencies · 100% Bilingual EN/ZH · Dark/Light Adaptive Diagrams
-   High-Res Dotted World Map · Interactive ROI Calculator · 5 Stepper Sims
+   FUMA AI F1 PRO — Flagship Sapphire Edition Runtime (Craft Polish v3)
+   Zero dependencies · 100% Bilingual EN/ZH · Vector Engineering Blueprint SVG
+   Uncropped 9:16 Cinema Chapters · 3-Way Comparison Matrix · ROI Calculator
    ========================================================================== */
 
 (() => {
@@ -13,12 +13,13 @@
     color: "trio",
     pricingRegion: "global",
     roiMode: "calls",
+    activeVideo: "flagship",
     simSteps: [0, 0, 0, 0, 0],
     simPaused: [false, false, false, false, false],
   };
 
   /* ------------------------------------------------------------------------
-     1. Complete Bilingual Dictionary (100% EN / 中文 zero-leftover parity)
+     1. Complete Bilingual Dictionary (100% EN / 中文 parity)
      ------------------------------------------------------------------------ */
   const I18N = {
     en: {
@@ -27,6 +28,7 @@
       nav_highlights: "Highlights",
       nav_hardware: "Hardware",
       nav_tech: "Technologies",
+      nav_proof: "Field Proof",
       nav_pricing: "Pricing",
       nav_cta: "Try 30s AI Call",
       hero_line1: "The Commercial AI Phone",
@@ -34,14 +36,18 @@
       hero_sub: "<strong>Physical AI Push-to-Talk. 24/7 Missed-Call Receptionist. Native Anti-Ban Matrix.</strong> Built into a purpose-built desk smartphone with <strong>$0 monthly SaaS rent</strong>.",
       hero_cta_primary: "Test 30s Live AI Call",
       hero_cta_secondary: "Order F1 PRO · $599",
-      hero_meta: '6.38" 16:10 Wide Screen · Independent Side AI Key · 20,000 Credits Included · English · Mandarin · Malay',
+      trust_1: "Verified Retail Pickup",
+      trust_2: "Voice Latency",
+      trust_3: "Physical AI Hardware",
+      trust_4: "Platform SaaS Rent",
       mode_receptionist: "24/7 AI Receptionist",
       mode_callback: "60s Lead Callback",
       mode_content: "TikTok & RedNote Studio",
       mode_matrix: "Anti-Ban Fleet Matrix",
       mode_aikey: "Side Physical AI Key",
-      demo_live_badge: "online · 480ms voice",
-      demo_search: "Search FUMA agents...",
+      demo_hw_bar: "Dual-SIM 4G LTE · Real Baseband",
+      demo_live_badge: "Voice Engine · 480ms",
+      demo_search: "Active FUMA Agents",
       thread_1_name: "Front Desk AI",
       thread_1_sub: "Booked $480 implant consult",
       thread_2_name: "Speed-to-Lead",
@@ -52,24 +58,24 @@
       thread_4_sub: "Dual-SIM real baseband · 0 bans",
       thread_5_name: "Push-to-Talk Key",
       thread_5_sub: "Hold side key to brief FUMA",
-      thread_now: "Now",
+      thread_now: "Live",
       demo_play_btn: "Replay flow",
       ptt_btn_label: "Press Side AI Key (Demo)",
       dock_caption: "Dedicated desk hardware. Never touches your personal iPhone or SIM.",
       hl_title: "Product Highlights",
       hl_sub: "One dedicated commercial phone replaces fragmented voice SaaS stacks, shadowbanned cloud phones, and unreturned after-hours calls—without monthly platform rent.",
-      hw_title: 'Engineered as a <span class="mint-text">Commercial Appliance</span> for Your Front Desk',
+      hw_title: 'Engineered as a <span class="accent-text">Commercial Appliance</span> for Your Front Desk',
       hw_sub: "Inspired by commercial POS reliability—not fragile consumer AI gadgets. Wide 16:10 canvas, real dual-SIM 4G silicon, and a dedicated tactile side AI key.",
       hw_tab_finishes: "3 Executive Finishes",
       hw_tab_display: '6.38" 16:10 Wide Screen',
       hw_tab_aikey: "Independent Side AI Key",
       hw_tab_power: "50MP + 4600mAh Endurance",
-      hw_tab_specs: "Full Specs & Dimensions",
+      hw_tab_specs: "Full Specs & Blueprint",
       color_trio: "All 3 Trio · Studio",
       color_obsidian: "Obsidian",
       color_ivory: "Ivory",
       color_crimson: "Crimson",
-      tech_title: 'Key <span class="mint-text">Technologies</span>',
+      tech_title: 'Key <span class="accent-text">Technologies</span>',
       tech_sub: "Hardware baseband isolation meets sub-second multilingual voice AI, compliance guardrails, and native CRM handoff.",
       arch_rail_label: "Dedicated Desk Terminal",
       arch_n1_title: "Voice & Trigger Perception",
@@ -91,7 +97,7 @@
       arch_a3_s: "Instant Follow-Up",
       arch_a4: "Sales Coach",
       arch_a4_s: "Intern → Top Closer",
-      arch_loop: "↻ Continuous Self-Improving Playbook Loop · Webhook Sync to WhatsApp / GoHighLevel / HubSpot",
+      arch_loop: "Continuous Self-Improving Playbook Loop · Webhook Sync to WhatsApp / GoHighLevel / HubSpot",
       bm_1_a: "FUMA F1 PRO",
       bm_1_b: "$0 / mo SaaS",
       bm_1_c: "Voice SaaS + CRM Stack",
@@ -127,7 +133,24 @@
       bento_5_d: "For SMMA & AI agencies: place a physical AI terminal on your client's desk to crush 90-day SaaS churn, while pushing hot leads straight into GHL.",
       bento_6_t: "Turns an Intern into a Closer",
       bento_6_d: "Verified in live retail operations: 2 ordinary clerks generated 1,459 calls, 654 pickups, and 21 qualified leads on ~$14 of credits.",
-      map_title: '<span class="mint-text">Global Footprint</span> Built for Local Merchants &amp; Agencies',
+      proof_title: 'Verified Field Proof. <span class="accent-text">Zero SaaS Bloat.</span>',
+      proof_sub: "Audited numbers from a live Shenzhen flagship storefront—plus an honest side-by-side comparison against monthly voice SaaS stacks and virtual cloud phones.",
+      proof_badge: "LIVE STORE AUDIT · DEC 7, 2026",
+      proof_store_title: "Shenzhen OCT Harbour Flagship Store",
+      proof_store_sub: "Operated by 2 regular front-desk staff (Bo Xue & Huang Shiyi) running daily RedNote/Douyin posts and 3–5km local outreach.",
+      pk_1: "Calls Completed",
+      pk_2: "Pickup Rate (654)",
+      pk_3: "AI-Qualified Hot Leads",
+      pk_4: "Total Credit Spend (~¥98)",
+      proof_quote_text: '“Every business owner needs a sales agent like this—through real-time AI sales coaching, it turns an ordinary intern into a top-performing closer.”',
+      proof_quote_author: "— Jiawei · Verified Enterprise Buyer · Dec 4, 2026",
+      cmp_title: "Why Merchants Switch to Dedicated Hardware",
+      cmp_sub: "Full Year-1 ownership economics compared head-to-head.",
+      cmp_col_metric: "Criteria",
+      cmp_col_fuma: "FUMA F1 PRO",
+      cmp_col_saas: "Voice SaaS",
+      cmp_col_cloud: "Cloud Phones",
+      map_title: '<span class="accent-text">Global Footprint</span> Built for Local Merchants &amp; Agencies',
       map_sub: "Shipping directly from Shenzhen with multilingual voice packs and regional compliance playbooks across Southeast Asia, North America, Europe, and Australia.",
       pin_la: "Los Angeles · Inbound AI Live",
       pin_ldn: "London · GHL Agency Node",
@@ -143,13 +166,20 @@
       w3_lbl: "WAVE 3 · B2B2B SCALE",
       w3_t: "North America & UK AI Agencies",
       w3_d: "Turnkey hardware-in-a-box for GoHighLevel & SMMA agencies: $420 wholesale + 30% lifetime recurring credit revenue share.",
-      film_title: 'See <span class="mint-text">FUMA F1 PRO</span> in Real Action',
-      film_sub: "Watch the official commercial film or switch directly to raw multi-device field footage.",
-      vid_flagship: "Official Commercial Film (41s · Narrated)",
-      vid_matrix: "Raw Multi-Device Live Operation Footage",
+      film_title: 'See <span class="accent-text">FUMA F1 PRO</span> in Real Action',
+      film_sub: "Watch the uncropped vertical 1080p commercial film or jump straight into raw multi-device field footage.",
+      vid_flagship: "Official Commercial Film (Narrated)",
+      vid_flagship_desc: "Complete hardware walkthrough, side physical AI key trigger, and 24/7 commercial workflow.",
+      vid_matrix: "Raw Multi-Device Field Footage",
+      vid_matrix_desc: "Unedited multi-unit live operation demonstrating physical matrix stability and automated publishing.",
+      film_ch_head: "Jump to Highlight Moments",
+      ch_1: "Physical Hardware & Side AI Key",
+      ch_2: "24/7 AI Receptionist & Call Recovery",
+      ch_3: "Content Studio & Native Multi-Open",
+      ch_4: "One-Time Hardware Ownership Math",
       film_caption: "Want to hear the voice latency yourself? Request a live 30-second test call from a real FUMA F1 PRO unit directly to your phone.",
       film_cta: "Book a 15-Min Live Demo →",
-      price_title: 'Own Your AI Phone. Pay <span class="mint-text">Zero Monthly Rent.</span>',
+      price_title: 'Own Your AI Phone. Pay <span class="accent-text">Zero Monthly Rent.</span>',
       price_sub: "Calculate your exact first-year payback below—then pick your hardware tier with pre-loaded credits and zero subscription traps.",
       roi_title: "Interactive Payback & Savings Calculator",
       roi_tab_calls: "Missed-Call Recovery",
@@ -164,7 +194,7 @@
       unbox_title: "Hand Your Clients Physical AI Hardware They Never Cancel",
       unbox_desc: "Stop losing retainers when local businesses forget to log into GoHighLevel. Place a boxed FUMA F1 PRO on their front desk—you earn $420 wholesale margin upfront plus 30% lifetime credit revenue share.",
       unbox_cta: "Request $450 Refundable Demo Unit →",
-      final_h2: 'Your 24/7 AI sales team is <span class="mint-text">one press away.</span>',
+      final_h2: 'Your 24/7 AI sales team is <span class="accent-text">one press away.</span>',
       final_sub: "Stop losing leads to unanswered calls and overpriced SaaS subscriptions. Put FUMA F1 PRO on your desk and hear it close its first lead today.",
       final_cta1: "Test 30s Live AI Call",
       final_cta2: "Apply as Agency Partner",
@@ -208,6 +238,7 @@
       nav_highlights: "核心亮点",
       nav_hardware: "硬件工艺",
       nav_tech: "底层技术",
+      nav_proof: "实测战报",
       nav_pricing: "价格方案",
       nav_cta: "体验 30 秒 AI 通话",
       hero_line1: "专职商业 AI 增长手机",
@@ -215,14 +246,18 @@
       hero_sub: "<strong>侧边独立物理 AI 键按住直说。24/7 漏接来电自动接听。真机防封多开矩阵。</strong> 一次买断实体商业专机，<strong>$0 月度 SaaS 订阅费</strong>。",
       hero_cta_primary: "预约 30 秒 AI 现场测试",
       hero_cta_secondary: "选购 F1 PRO · ¥3,980 起",
-      hero_meta: '6.38 英寸 16:10 宽屏 · 侧边物理 AI 键 · 内含 2 万–3.5 万积分 · 支持中 / 英 / 马来多语种',
+      trust_1: "深圳实测接通率",
+      trust_2: "拟人语音响应",
+      trust_3: "实体宽屏商业专机",
+      trust_4: "月度 SaaS 平台租费",
       mode_receptionist: "24/7 漏接 AI 前台",
       mode_callback: "60 秒表单回访",
       mode_content: "抖音 / 小红书 / TikTok 内容",
       mode_matrix: "真机防封矩阵",
       mode_aikey: "物理 AI 按键直控",
-      demo_live_badge: "在线 · 480ms 低延迟",
-      demo_search: "搜索福马 AI 智能体...",
+      demo_hw_bar: "双卡 4G 全网通 · 真实物理基带",
+      demo_live_badge: "语音引擎 · 480ms",
+      demo_search: "运行中的福马 AI 智能体",
       thread_1_name: "门店 AI 前台",
       thread_1_sub: "已预约 ¥3,200 口腔种植初诊",
       thread_2_name: "60 秒极速回访",
@@ -233,24 +268,24 @@
       thread_4_sub: "物理双卡基带 · 零虚拟环境封号",
       thread_5_name: "侧边物理 AI 键",
       thread_5_sub: "按住实体键直接下达经营指令",
-      thread_now: "此刻",
+      thread_now: "在线",
       demo_play_btn: "重播流程",
       ptt_btn_label: "按住侧边物理 AI 键（交互体验）",
       dock_caption: "放在门店前台/办公桌上的专职业务机，彻底隔离您的私人主力手机。",
       hl_title: "五大核心增长能力",
       hl_sub: "一台福马 F1 PRO 商业专机，替代昂贵的云语音月租、易封号的云手机与无人值守的漏接电话，一次拥有、零月租绑架。",
-      hw_title: '按<span class="mint-text">商业基础设施</span>标准打造，为高频成交桌面而生',
+      hw_title: '按<span class="accent-text">商业基础设施</span>标准打造，为高频成交桌面而生',
       hw_sub: "绝非昙花一现的消费级 AI 玩具。6.38 英寸 16:10 商务宽屏、双卡 4G 物理真机基带与一按直达的侧边独立物理 AI 键。",
       hw_tab_finishes: "三款商务配色",
       hw_tab_display: '6.38" 16:10 宽屏',
       hw_tab_aikey: "侧边独立物理 AI 键",
       hw_tab_power: "50MP 影像 + 4600mAh",
-      hw_tab_specs: "完整参数与尺寸",
+      hw_tab_specs: "完整参数与尺寸蓝图",
       color_trio: "三色棚拍全景",
       color_obsidian: "岩黑 · Obsidian",
       color_ivory: "鎏白 · Ivory",
       color_crimson: "嫣红 · Crimson",
-      tech_title: '底层<span class="mint-text">硬核架构</span>与合规底座',
+      tech_title: '底层<span class="accent-text">硬核架构</span>与合规底座',
       tech_sub: "物理真机防关联、亚秒级多语种语音对话、海内外法规合规护栏与 CRM 一键推送深度融合。",
       arch_rail_label: "桌面专职商业终端",
       arch_n1_title: "全渠道触发与语音感知",
@@ -272,7 +307,7 @@
       arch_a3_s: "WhatsApp/企微秒回",
       arch_a4: "金牌销冠教练",
       arch_a4_s: "把实习生打造成销冠",
-      arch_loop: "↻ 持续自进化行业话术闭环 · 支持 Webhook 推送至 WhatsApp / GoHighLevel / HubSpot",
+      arch_loop: "持续自进化行业话术闭环 · 支持 Webhook 推送至 WhatsApp / GoHighLevel / HubSpot",
       bm_1_a: "福马 F1 PRO",
       bm_1_b: "¥0 / 月租",
       bm_1_c: "海外语音 SaaS + CRM",
@@ -308,7 +343,24 @@
       bento_5_d: "面向海外 SMMA/GHL 代理商提供看得见的实体前台终端，彻底解决纯软件 90 天高退订痛点，线索自动回传现有 CRM。",
       bento_6_t: "把实习生打造成金牌销售",
       bento_6_d: "深圳欢乐海岸「机遇时空」2026.12.7 真实门店实测：2 名普通店员跑出 1,459 通外呼、44.83% 接通率、21 个高意向线索，仅耗约 ¥98。",
-      map_title: '<span class="mint-text">全球化部署</span>，服务海内外中小门店与渠道代理',
+      proof_title: '真实门店战报，<span class="accent-text">告别软件月租陷阱</span>',
+      proof_sub: "来自深圳欢乐海岸实测门店的一手审计数据，并与海外月租 SaaS 语音系统、云手机方案做透明横向对比。",
+      proof_badge: "深圳实测战报 · 2026.12.7",
+      proof_store_title: "机遇时空 · 深圳欢乐海岸旗舰店",
+      proof_store_sub: "由门店 2 名普通员工（薄学、黄诗怡）独立操作，同步跑通小红书、抖音发布及周边 3–5 公里客群外呼。",
+      pk_1: "总呼叫通数",
+      pk_2: "实测接通率 (654通)",
+      pk_3: "AI 初筛高意向线索",
+      pk_4: "全部积分耗费 (~¥98)",
+      proof_quote_text: "“这产品太棒了！很多老板都需要，通过智能体的销售提示分析模式，直接把一个实习生打造成金牌销售。”",
+      proof_quote_author: "—— 嘉伟先生 · 企业主真实好评 · 2026.12.4",
+      cmp_title: "为什么实体老板和跨境团队都在换专用硬件",
+      cmp_sub: "首年总拥有成本（TCO）与风控安全性逐项对比。",
+      cmp_col_metric: "核心维度",
+      cmp_col_fuma: "福马 F1 PRO",
+      cmp_col_saas: "月租语音 SaaS",
+      cmp_col_cloud: "虚拟云手机",
+      map_title: '<span class="accent-text">全球化部署</span>，服务海内外中小门店与渠道代理',
       map_sub: "深圳直发全球，覆盖马来西亚、新加坡、澳美加海外华人商圈、跨境卖家矩阵与欧美数字营销代理商网络。",
       pin_la: "洛杉矶 · 入站 AI 接待在线",
       pin_ldn: "伦敦 · GHL 代理节点",
@@ -324,13 +376,20 @@
       w3_lbl: "波次 3 · B2B2B 爆发",
       w3_t: "欧美英澳代理商渠道网络",
       w3_d: "交钥匙白标实体终端方案：$420 批发价（10 台起）+ 30% 积分复充终身管道分成。",
-      film_title: '眼见为实：<span class="mint-text">FUMA F1 PRO</span> 商业宣传与实拍',
-      film_sub: "观看 41 秒旗舰商业宣传片，或一键切换至真实多机联动后台实拍画面。",
-      vid_flagship: "旗舰商业宣传片（41 秒配音配乐版）",
+      film_title: '眼见为实：<span class="accent-text">FUMA F1 PRO</span> 竖屏高清实拍',
+      film_sub: "完整 9:16 零裁切影院画幅播放官方商业宣传片，或一键切换至真实多机联动实战原片。",
+      vid_flagship: "旗舰商业宣传片（41 秒配音版）",
+      vid_flagship_desc: "全景呈现机身工艺、侧边物理 AI 键唤醒及 24/7 接单内容闭环。",
       vid_matrix: "真机多开与自动化实战原片",
+      vid_matrix_desc: "2 分 20 秒无修饰多机实操录屏，验证真机矩阵稳定运行与自动化分发。",
+      film_ch_head: "点击章节直达高光片段",
+      ch_1: "硬件外观与侧边物理 AI 键",
+      ch_2: "24/7 漏接来电自动接待预约",
+      ch_3: "短视频内容工厂与原生多开",
+      ch_4: "一次买断对比月租成本算账",
       film_caption: "百闻不如一听：立即预约，让真实福马 F1 PRO 设备现场拨通您的电话体验 30 秒自然对话。",
       film_cta: "预约 15 分钟真人+真机演示 →",
-      price_title: '一次买断硬件，彻底告别<span class="mint-text">高昂月租</span>',
+      price_title: '一次买断硬件，彻底告别<span class="accent-text">高昂月租</span>',
       price_sub: "先用下方计算器算清您的年度挽回收益与回本天数，再按需选择预装积分版本。",
       roi_title: "实时回本与降本算账计算器",
       roi_tab_calls: "漏接来电挽回测算",
@@ -345,7 +404,7 @@
       unbox_title: "把看得见的实体 AI 终端交到客户前台，彻底终结 90 天退订潮",
       unbox_desc: "别再卖客户看不到摸不着、两个月就退订的纯软件服务。将高定礼盒版 FUMA F1 PRO 摆上客户前台——代理商享 $420 批发价差 + 30% 客户积分终身管道分成。",
       unbox_cta: "申请 $450 可全额返还评测样机 →",
-      final_h2: '您的 24/7 AI 销冠团队，<span class="mint-text">一按即达。</span>',
+      final_h2: '您的 24/7 AI 销冠团队，<span class="accent-text">一按即达。</span>',
       final_sub: "不再让漏接来电和高额软件月租吞噬利润。今天就把 FUMA F1 PRO 摆上您的业务桌。",
       final_cta1: "预约 30 秒 AI 现场测试",
       final_cta2: "申请渠道 / 海外代理合作",
@@ -385,6 +444,23 @@
     },
   };
 
+  const COMPARE_ROWS = {
+    en: [
+      { metric: "Year-1 Cost", fuma: "$599 once ($0/mo)", saas: "$5,964–$18,000/yr", cloud: "$3,600–$4,600/yr (10)" },
+      { metric: "Platform Ban Risk", fuma: "0% Real Physical Silicon", saas: "N/A (No Social Matrix)", cloud: "High (ARM Emulators)" },
+      { metric: "Launch Speed", fuma: "10 min · Zero Code", saas: "2–4 weeks API config", cloud: "Proxy + ROM setup" },
+      { metric: "Asset Ownership", fuma: "100% Owned Hardware", saas: "$0 equity on cancel", cloud: "$0 equity on cancel" },
+      { metric: "Agency Retention", fuma: "Physical desk presence", saas: "High 90-day churn", cloud: "Frequent account loss" },
+    ],
+    zh: [
+      { metric: "首年综合成本", fuma: "¥3,980 / $599 买断（零月租）", saas: "¥4万–¥12万 / 年订阅", cloud: "10 台约 $3,600–$4,600/年" },
+      { metric: "平台防封安全", fuma: "100% 真实物理双卡基带", saas: "无短视频防封矩阵能力", cloud: "高风险（虚拟机 0 播放）" },
+      { metric: "上手部署时间", fuma: "10 分钟 · 零代码呼转", saas: "2–4 周复杂后台联调", cloud: "需繁琐配置住宅 IP/镜像" },
+      { metric: "资产归属权", fuma: "永久拥有实体硬件资产", saas: "停费即停服，归零", cloud: "月月交租，零残值" },
+      { metric: "代理商续费粘性", fuma: "摆上客户前台，极低退订", saas: "纯软件 90 天高流失", cloud: "封号即流失客户" },
+    ],
+  };
+
   const FORM_OPTIONS = {
     en: {
       industries: [
@@ -409,12 +485,11 @@
   };
 
   /* ------------------------------------------------------------------------
-     2. Interactive Hero Command Center Modes (Wired with New Bespoke Visuals!)
+     2. Interactive Hero Command Center Modes (100% Unified FUMA Blue Visuals)
      ------------------------------------------------------------------------ */
   const DEMO_FLOWS = {
     receptionist: {
-      img: "./assets/images/teamily-desk-reception.jpg",
-      contain: false,
+      img: "./assets/images/fuma-blue-desk-reception.jpg",
       en: {
         title: "24/7 Missed-Call AI Receptionist",
         sub: "After-hours dental & medspa call answered in 0.48s — zero lost bookings",
@@ -451,8 +526,7 @@
       },
     },
     callback: {
-      img: "./assets/images/teamily-agency-unboxing.jpg",
-      contain: false,
+      img: "./assets/images/fuma-blue-widescreen-ui.jpg",
       en: {
         title: "60-Second Opt-In Lead Callback",
         sub: "Meta & website form submissions dialed within 18 seconds while intent peaks",
@@ -488,7 +562,6 @@
     },
     content: {
       img: "./assets/images/teamily-creator-shoot.jpg",
-      contain: false,
       en: {
         title: "All-in-One TikTok, Reels & RedNote Content Studio",
         sub: "One ordinary clerk produces daily local-traffic videos without hiring editors",
@@ -521,8 +594,7 @@
       },
     },
     matrix: {
-      img: "./assets/images/teamily-matrix-studio.jpg",
-      contain: false,
+      img: "./assets/images/fuma-blue-matrix-fleet.jpg",
       en: {
         title: "Real Silicon Multi-Account Fleet Matrix",
         sub: "Physical Dual-SIM baseband & Zhuoyi OS native multi-open crush cloud-phone shadowbans",
@@ -555,8 +627,7 @@
       },
     },
     aikey: {
-      img: "./assets/images/scene-ai-button-hand.jpg",
-      contain: false,
+      img: "./assets/images/fuma-blue-aikey-macro.jpg",
       en: {
         title: "Independent Side Physical AI Key",
         sub: "No unlocking. No hunting through 200 CRM buttons. Press, speak, delegate.",
@@ -591,12 +662,10 @@
   };
 
   /* ------------------------------------------------------------------------
-     3. Five Alternating Product Highlights (Upgraded with 5 New Bespoke Photos)
+     3. Five Alternating Highlights (100% Unified Sapphire Visuals, No Legacy Screenshots)
      ------------------------------------------------------------------------ */
   const HIGHLIGHTS = [
     {
-      num: "01",
-      tag: { en: "PHYSICAL AI KEY", zh: "独立物理 AI 键" },
       title: {
         en: "Press once. Command an entire sales and content team with your voice.",
         zh: "按住实体按键，开口一句话指挥整支 AI 营销团队",
@@ -613,17 +682,17 @@
         {
           tab: { en: "Press Key", zh: "按住侧键" },
           chip: "HARDWARE TRIGGER · 0.5s",
-          img: "./assets/images/scene-ai-button-hand.jpg",
+          img: "./assets/images/fuma-blue-aikey-macro.jpg",
           title: { en: "Muscle-Memory Tactile Control", zh: "盲操级实体触感直达" },
           text: {
-            en: "Thumb presses the dedicated physical side AI button—instantly waking the multi-agent OS even from a locked screen.",
-            zh: "大拇指自然按住侧边独立物理键，锁屏状态也能毫秒级直连 AI 商业大脑。",
+            en: "Thumb presses the micro-knurled physical side AI button—instantly waking the multi-agent OS even from a locked screen.",
+            zh: "大拇指自然按住微滚花独立物理 AI 键，锁屏状态也能毫秒级直连商业智能体大脑。",
           },
         },
         {
           tab: { en: "Voice Brief", zh: "语音下令" },
           chip: "NATURAL SPEECH · EN/ZH/MY",
-          img: "./assets/images/scene-ai-hand-office.jpg",
+          img: "./assets/images/fuma-blue-desk-reception.jpg",
           title: { en: "Speak Like Talking to Your Manager", zh: "像吩咐店长一样自然说话" },
           text: {
             en: '"Follow up today\'s 12 inquiries, post tonight\'s promo video, and send me confirmed appointments."',
@@ -632,8 +701,8 @@
         },
         {
           tab: { en: "Auto-Execute", zh: "并行执行" },
-          chip: "MULTI-AGENT PARALLEL",
-          img: "./assets/images/hw-split-screen.png",
+          chip: "16:10 SPLIT-SCREEN OS",
+          img: "./assets/images/fuma-blue-widescreen-ui.jpg",
           title: { en: "Split-Screen Parallel Execution", zh: "原生分屏多任务同步跑" },
           text: {
             en: "Voice agent handles callbacks while Content Studio cuts and schedules your video simultaneously on the 16:10 wide screen.",
@@ -653,8 +722,6 @@
       ],
     },
     {
-      num: "02",
-      tag: { en: "24/7 AI VOICE ENGINE", zh: "24/7 拟人语音引擎" },
       title: {
         en: "Never miss another customer call. Qualify & book leads in under 60 seconds.",
         zh: "永不漏接高价值来电，60 秒内完成意向初筛与预约",
@@ -671,7 +738,7 @@
         {
           tab: { en: "Incoming Call", zh: "来电触发" },
           chip: "AFTER-HOURS DESK · LIVE",
-          img: "./assets/images/teamily-desk-reception.jpg",
+          img: "./assets/images/fuma-blue-desk-reception.jpg",
           title: { en: "Zero Missed After-Hours Calls", zh: "下班后无人接听自动无缝接管" },
           text: {
             en: "Keep your existing clinic or store number—simply forward unanswered calls to FUMA F1 PRO in 3 minutes.",
@@ -681,7 +748,7 @@
         {
           tab: { en: "AI Qualifies", zh: "拟人初筛" },
           chip: "INTENT SCORING · <800ms",
-          img: "./assets/images/teamily-agency-unboxing.jpg",
+          img: "./assets/images/fuma-blue-widescreen-ui.jpg",
           title: { en: "Answers Pricing & Books Slots", zh: "懂行业报价、会引导预约" },
           text: {
             en: "Trained on your exact service menu and FAQs. Handles interruptions smoothly and discloses AI identity when required.",
@@ -711,8 +778,6 @@
       ],
     },
     {
-      num: "03",
-      tag: { en: "REAL SILICON MATRIX", zh: "真机防封多开矩阵" },
       title: {
         en: "Native physical baseband. Zero cloud-phone shadowbans.",
         zh: "真实物理芯片与双卡基带，彻底告别云手机 0 播放封号",
@@ -729,7 +794,7 @@
         {
           tab: { en: "Hardware ID", zh: "真实指纹" },
           chip: "REAL SILICON FLEET",
-          img: "./assets/images/teamily-matrix-studio.jpg",
+          img: "./assets/images/fuma-blue-matrix-fleet.jpg",
           title: { en: "Authentic Physical Device Telemetry", zh: "100% 物理真机矩阵工位" },
           text: {
             en: "Real cellular baseband, physical battery thermal profile, and native camera pipeline—indistinguishable from organic creators.",
@@ -739,7 +804,7 @@
         {
           tab: { en: "Multi-Open", zh: "原生多开" },
           chip: "ZHUOYI OS · ANDROID 16",
-          img: "./assets/images/hw-multi-open.png",
+          img: "./assets/images/fuma-blue-widescreen-ui.jpg",
           title: { en: "System-Level Isolated Multi-Open", zh: "系统底层隔离多开分屏" },
           text: {
             en: "Run isolated WhatsApp Business, TikTok, Instagram, and RedNote accounts smoothly on 8GB/12GB RAM without lag.",
@@ -747,9 +812,9 @@
           },
         },
         {
-          tab: { en: "Auto-Post", zh: "矩阵分发" },
-          chip: "FLEET ORCHESTRATION",
-          img: "./assets/images/live-matrix-poster.jpg",
+          tab: { en: "Partner Kit", zh: "代理交付" },
+          chip: "AGENCY FLEET READY",
+          img: "./assets/images/fuma-blue-unboxing-agency.jpg",
           title: { en: "10-Device Fleet, 1 Operator", zh: "1 人轻松统筹 10 台矩阵机" },
           text: {
             en: "Replace tangled DIY 50-phone racks with bloated batteries—one operator oversees high-converting AI phones effortlessly.",
@@ -759,7 +824,7 @@
         {
           tab: { en: "TCO Savings", zh: "成本对比" },
           chip: "10-PACK SAVINGS MATH",
-          img: "./assets/images/teamily-trio-dark-studio.jpg",
+          img: "./assets/images/fuma-blue-trio-dark.jpg",
           title: { en: "Save $3,600+ Every Year After Year 1", zh: "次年起每年净省 $3,600+ 租金" },
           text: {
             en: "10 cloud phones + proxies drain ~$4,200/yr forever with $0 resale value. 10 FUMA phones ($4,990) drop Year-2 hardware rent to $0.",
@@ -769,8 +834,6 @@
       ],
     },
     {
-      num: "04",
-      tag: { en: "AI CONTENT STUDIO", zh: "内置 AI 内容工作室" },
       title: {
         en: "Turn one front-desk clerk into a daily TikTok, IG & RedNote studio.",
         zh: "把普通前台店员，变成日更爆款的短视频与图文增长引擎",
@@ -795,20 +858,19 @@
           },
         },
         {
-          tab: { en: "Script", zh: "生成脚本" },
-          chip: "HIGH-CONVERT HOOKS",
-          img: "./assets/images/hw-wide-screen.png",
-          contain: true,
-          title: { en: "Local Pain-Point Scripts in Seconds", zh: "秒出高转化同城痛点文案" },
+          tab: { en: "Optics", zh: "光学模组" },
+          chip: "DUAL-LENS 50MP MODULE",
+          img: "./assets/images/fuma-blue-power-camera.jpg",
+          title: { en: "Commercial-Grade Optics & All-Day Battery", zh: "50MP 光学主摄 + 4600mAh 续航" },
           text: {
-            en: "AI writes platform-native hooks for TikTok, Instagram Reels, and Xiaohongshu tailored to local buyer psychology.",
-            zh: "针对 TikTok、IG Reels 与小红书不同算法偏好，自动生成前 3 秒停滑钩子与成交行动号召。",
+            en: "Purpose-built horizontal dual-lens camera island paired with a 4600mAh commercial battery built for non-stop daily shoots.",
+            zh: "标志性横向药丸双摄模组搭配 4600mAh 商规大电池，全天候门店拍摄剪辑不焦虑。",
           },
         },
         {
-          tab: { en: "Edit", zh: "智能剪辑" },
+          tab: { en: "Edit 16:10", zh: "宽屏审片" },
           chip: "16:10 STUDIO CANVAS",
-          img: "./assets/images/scene-store-case.jpg",
+          img: "./assets/images/fuma-blue-widescreen-ui.jpg",
           title: { en: "Wide 16:10 Screen Built for Review", zh: "16:10 宽屏一目了然审片" },
           text: {
             en: "Review captions, overlays, and call-to-action buttons comfortably on the 6.38-inch executive wide display.",
@@ -818,7 +880,7 @@
         {
           tab: { en: "Publish", zh: "定时引流" },
           chip: "TRAFFIC → INBOUND CALL",
-          img: "./assets/images/teamily-desk-reception.jpg",
+          img: "./assets/images/fuma-blue-desk-reception.jpg",
           title: { en: "Closed-Loop Content-to-Call Funnel", zh: "内容引流直接导流 AI 接单" },
           text: {
             en: "Every post drives local prospects straight to your WhatsApp or phone—where FUMA AI closes them instantly.",
@@ -828,8 +890,6 @@
       ],
     },
     {
-      num: "05",
-      tag: { en: "VERIFIED FIELD PROOF", zh: "真实门店实测战报" },
       title: {
         en: 'Proven on real shop floors. "Turns an intern into a top closer."',
         zh: "真实门店一手战报背书：“把一个实习生打造成金牌销售”",
@@ -884,7 +944,7 @@
           },
         },
         {
-          tab: { en: "ROI Calc", zh: "回本测算" },
+          tab: { en: "ROI Math", zh: "回本测算" },
           chip: "AGENCY & MERCHANT ROI",
           stats: [
             { val: "$3,500", lbl: { en: "1 Front-Desk Salary/mo", zh: "海外 1 名雇员月薪" } },
@@ -903,12 +963,12 @@
   ];
 
   /* ------------------------------------------------------------------------
-     4. Hardware Craft Studio (Includes Dark Studio Trio + Adaptive Dimensions)
+     4. Hardware Craft Studio (Unified Sapphire Renders + Precision Vector Blueprint)
      ------------------------------------------------------------------------ */
   const HARDWARE_DATA = {
     finishes: {
       imgMap: {
-        trio: { src: "./assets/images/teamily-trio-dark-studio.jpg", fullBleed: true },
+        trio: { src: "./assets/images/fuma-blue-trio-dark.jpg", fullBleed: true },
         obsidian: { src: "./assets/images/color-obsidian.png", fullBleed: false },
         ivory: { src: "./assets/images/color-ivory.png", fullBleed: false },
         crimson: { src: "./assets/images/color-crimson.png", fullBleed: false },
@@ -916,7 +976,7 @@
       showSwatches: true,
       en: {
         title: "Three Executive Finishes Built for Business Desks",
-        desc: "Crafted to sit proudly beside your clinic counter, showroom desk, or agency command station. Inspect the dark basalt studio trio or zoom into Obsidian, Ivory, and Crimson individually.",
+        desc: "Crafted to sit proudly beside your clinic counter, showroom desk, or agency command station. Inspect the sapphire-lit basalt trio or zoom into Obsidian, Ivory, and Crimson individually.",
         specs: [
           { k: "Chassis Footprint", v: "150.3 × 94.5 × 8.95 mm" },
           { k: "Form Factor", v: "Executive 16:10 Wide Slab" },
@@ -926,7 +986,7 @@
       },
       zh: {
         title: "三款商务高定配色，立于前台尽显专业气场",
-        desc: "岩黑沉稳、鎏白雅致、嫣红辨识度拉满——支持浏览深岩棚拍三色全景，或点击单色近距离端详悬浮机身工艺。",
+        desc: "岩黑沉稳、鎏白雅致、嫣红辨识度拉满——支持浏览蓝调深岩三色全景，或点击单色近距离端详机身工艺。",
         specs: [
           { k: "整机三维尺寸", v: "150.3 × 94.5 × 8.95 mm" },
           { k: "标志形态", v: "16:10 商务宽屏直板机身" },
@@ -936,8 +996,8 @@
       },
     },
     display: {
-      img: "./assets/images/hw-wide-screen.png",
-      fullBleed: false,
+      img: "./assets/images/fuma-blue-widescreen-ui.jpg",
+      fullBleed: true,
       showSwatches: false,
       en: {
         title: '6.38" 16:10 90Hz Wide Productivity Canvas',
@@ -961,12 +1021,12 @@
       },
     },
     aikey: {
-      img: "./assets/images/hw-ai-button.jpg",
+      img: "./assets/images/fuma-blue-aikey-macro.jpg",
       fullBleed: true,
       showSwatches: false,
       en: {
         title: "Independent Side Physical AI Key",
-        desc: "Just like a commercial walkie-talkie for your AI workforce. Press and hold directly to speak—bypassing menus, apps, and typing completely.",
+        desc: "Machined tactile push-to-talk key with a subtle anodized sapphire edge. Press and hold directly to speak—bypassing menus, apps, and typing completely.",
         specs: [
           { k: "Trigger Speed", v: "0.5s Hardware Interrupt" },
           { k: "Hands-Free Alt", v: 'Voice Wake "Fuma Fuma"' },
@@ -976,7 +1036,7 @@
       },
       zh: {
         title: "侧边独立物理 AI 键，按住直接和 AI 对话",
-        desc: "彻底消灭“亮屏→解锁→找 App→点按钮”的四步损耗。无论店员年龄或电脑水平如何，按住侧键说话即可立即驱动全套业务。",
+        desc: "精密微滚花实体侧键配阳极蓝倒角，彻底消灭“亮屏→解锁→找 App”的繁琐步骤，无论员工电脑水平如何，按住开口即可驱动全套业务。",
         specs: [
           { k: "硬件唤醒速度", v: "0.5 秒实体直达" },
           { k: "免提语音唤醒", v: "随时呼唤「福马福马」" },
@@ -986,12 +1046,12 @@
       },
     },
     power: {
-      img: "./assets/images/hw-battery-cutaway.png",
-      fullBleed: false,
+      img: "./assets/images/fuma-blue-power-camera.jpg",
+      fullBleed: true,
       showSwatches: false,
       en: {
         title: "All-Day 4600mAh Endurance & 50MP Content Camera",
-        desc: "Built for continuous commercial shifts: high-density 4600mAh battery powers uninterrupted voice & matrix workloads, paired with a sharp 50MP rear sensor for instant store videos.",
+        desc: "Built for continuous commercial shifts: high-density 4600mAh battery powers uninterrupted voice & matrix workloads, paired with a sharp 50MP horizontal dual-lens camera island.",
         specs: [
           { k: "Battery Capacity", v: "4600mAh Commercial Cell" },
           { k: "Rear Main Camera", v: "50MP High-Clarity Sensor" },
@@ -1001,7 +1061,7 @@
       },
       zh: {
         title: "4600mAh 商规长续航 + 5000 万高清主摄",
-        desc: "专为门店全天高频在线与矩阵任务优化供电表现；后置 5000 万主摄随手拍出高质感探店、产品与门店实景视频。",
+        desc: "专为门店全天高频在线与矩阵任务优化供电表现；标志性横向药丸 5000 万主摄随手拍出高质感探店、产品与门店实景视频。",
         specs: [
           { k: "电池容量", v: "4600mAh 持久续航" },
           { k: "后置主摄", v: "5000 万高清镜头" },
@@ -1011,8 +1071,7 @@
       },
     },
     specs: {
-      imgDark: "./assets/images/hw-dimensions-dark.png",
-      imgLight: "./assets/images/hw-dimensions-light.png",
+      blueprint: true,
       fullBleed: false,
       showSwatches: false,
       en: {
@@ -1026,7 +1085,7 @@
         ],
       },
       zh: {
-        title: "全透明硬件参数与全球网络适配说明",
+        title: "全透明硬件参数与工业尺寸工程蓝图",
         desc: "搭载稳定高效的联发科 Helio G99 平台，支持双卡 4G 全网通与最高 256GB TF 扩展；海外兼容东南亚/欧澳 4G 卡，美国支持 Wi-Fi 云呼转及 T-Mobile 网络。",
         specs: [
           { k: "核心处理器", v: "联发科 Helio G99（4G LTE）" },
@@ -1037,6 +1096,96 @@
       },
     },
   };
+
+  function buildBlueprintSVG(lang) {
+    const isZh = lang === "zh";
+    const lblFront = isZh ? '6.38" 16:10 宽屏正面' : '6.38" 16:10 FRONT';
+    const lblProfile = isZh ? "8.95mm 机身侧面" : "8.95mm PROFILE";
+    const lblRear = isZh ? "50MP 横向双摄背面" : "50MP DUAL-LENS REAR";
+    const lblKeyLine1 = isZh ? "独立物理" : "Side Physical";
+    const lblKeyLine2 = isZh ? "AI 按键" : "AI Key";
+    const lblCam = isZh ? "50MP AI 主摄 + 闪光灯" : "50MP AI Optics + Flash";
+    const lblSim = isZh ? "双卡 4G + 256GB TF · USB-C" : "Dual-SIM 4G + 256GB TF · USB-C";
+
+    return `
+      <svg viewBox="0 0 640 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FUMA F1 PRO Engineering Dimensions Blueprint">
+        <!-- Subtle Blueprint Grid -->
+        <g stroke="var(--border-subtle)" stroke-width="0.8">
+          <line x1="20" y1="60" x2="620" y2="60" />
+          <line x1="20" y1="190" x2="620" y2="190" />
+          <line x1="20" y1="320" x2="620" y2="320" />
+          <line x1="160" y1="24" x2="160" y2="348" />
+          <line x1="330" y1="24" x2="330" y2="348" />
+          <line x1="490" y1="24" x2="490" y2="348" />
+        </g>
+
+        <!-- 1. Front Elevation (16:10 Wide Slab) -->
+        <g transform="translate(46, 56)">
+          <rect x="0" y="0" width="144" height="228" rx="18" fill="var(--bg-surface)" stroke="var(--brand-sky)" stroke-width="1.8" />
+          <rect x="8" y="8" width="128" height="212" rx="12" fill="var(--bg-elevated)" stroke="var(--border-main)" stroke-width="1" />
+          <circle cx="72" cy="18" r="3.2" fill="var(--text-tertiary)" />
+          <!-- Stylized waveform lines inside front screen -->
+          <path d="M26 114 H42 L48 96 L56 132 L64 88 L72 138 L80 94 L88 128 L96 106 L102 114 H118" stroke="var(--brand-sky)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <text x="72" y="160" text-anchor="middle" fill="var(--text-secondary)" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600">16:10 · 90Hz</text>
+          <!-- Width Callout 94.5mm -->
+          <line x1="0" y1="246" x2="144" y2="246" stroke="var(--brand-sky)" stroke-width="1.2" />
+          <line x1="0" y1="240" x2="0" y2="252" stroke="var(--brand-sky)" stroke-width="1.2" />
+          <line x1="144" y1="240" x2="144" y2="252" stroke="var(--brand-sky)" stroke-width="1.2" />
+          <text x="72" y="264" text-anchor="middle" fill="var(--text-primary)" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">94.5 mm</text>
+          <text x="72" y="-14" text-anchor="middle" fill="var(--text-tertiary)" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600">${lblFront}</text>
+        </g>
+
+        <!-- Height Callout 150.3mm -->
+        <g>
+          <line x1="222" y1="56" x2="222" y2="284" stroke="var(--brand-sky)" stroke-width="1.2" />
+          <line x1="216" y1="56" x2="228" y2="56" stroke="var(--brand-sky)" stroke-width="1.2" />
+          <line x1="216" y1="284" x2="228" y2="284" stroke="var(--brand-sky)" stroke-width="1.2" />
+          <text x="238" y="174" fill="var(--text-primary)" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" transform="rotate(-90 238 174)" text-anchor="middle">150.3 mm</text>
+        </g>
+
+        <!-- 2. Side Profile Elevation (8.95mm + Side Physical AI Key) -->
+        <g transform="translate(300, 56)">
+          <rect x="0" y="0" width="22" height="228" rx="9" fill="var(--bg-surface)" stroke="var(--brand-sky)" stroke-width="1.8" />
+          <!-- Volume Rocker -->
+          <rect x="21" y="42" width="4" height="30" rx="1.5" fill="var(--text-tertiary)" />
+          <!-- Highlighted Physical AI Key -->
+          <rect x="21" y="96" width="6" height="44" rx="2" fill="var(--brand-primary)" stroke="var(--brand-sky)" stroke-width="1" />
+          <line x1="32" y1="118" x2="62" y2="118" stroke="var(--brand-sky)" stroke-width="1.2" stroke-dasharray="3 3" />
+          <text x="11" y="-14" text-anchor="middle" fill="var(--text-tertiary)" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600">${lblProfile}</text>
+          <!-- Thickness Callout 8.95mm -->
+          <line x1="0" y1="246" x2="22" y2="246" stroke="var(--brand-sky)" stroke-width="1.2" />
+          <line x1="0" y1="240" x2="0" y2="252" stroke="var(--brand-sky)" stroke-width="1.2" />
+          <line x1="22" y1="240" x2="22" y2="252" stroke="var(--brand-sky)" stroke-width="1.2" />
+          <text x="11" y="264" text-anchor="middle" fill="var(--text-primary)" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">8.95 mm</text>
+        </g>
+        <text x="372" y="168" fill="var(--brand-sky)" font-family="DM Sans, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700">
+          <tspan x="372" dy="0">${lblKeyLine1}</tspan>
+          <tspan x="372" dy="15">${lblKeyLine2}</tspan>
+        </text>
+
+        <!-- 3. Rear Elevation (Horizontal Pill Dual-Camera Island) -->
+        <g transform="translate(458, 56)">
+          <rect x="0" y="0" width="144" height="228" rx="18" fill="var(--bg-surface)" stroke="var(--brand-sky)" stroke-width="1.8" />
+          <!-- Horizontal Pill Camera Module -->
+          <rect x="14" y="18" width="116" height="44" rx="22" fill="var(--bg-elevated)" stroke="var(--brand-sky)" stroke-width="1.6" />
+          <circle cx="38" cy="40" r="14" fill="var(--bg-main)" stroke="var(--text-secondary)" stroke-width="1.5" />
+          <circle cx="38" cy="40" r="6" fill="var(--brand-primary)" opacity="0.65" />
+          <circle cx="72" cy="40" r="12" fill="var(--bg-main)" stroke="var(--text-secondary)" stroke-width="1.4" />
+          <circle cx="72" cy="44" r="3.4" fill="var(--brand-ice)" />
+          <circle cx="106" cy="40" r="13" fill="var(--bg-main)" stroke="var(--border-main)" stroke-width="1.2" />
+          <text x="106" y="43" text-anchor="middle" fill="var(--text-tertiary)" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="700">50MP</text>
+          <!-- FUMA Mark on Lower Back -->
+          <text x="72" y="184" text-anchor="middle" fill="var(--brand-sky)" font-family="Outfit, sans-serif" font-size="13" font-weight="800">Fuma AI</text>
+          <text x="72" y="-14" text-anchor="middle" fill="var(--text-tertiary)" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600">${lblRear}</text>
+          <text x="72" y="264" text-anchor="middle" fill="var(--text-secondary)" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">${lblCam}</text>
+        </g>
+
+        <!-- Bottom Footer Note -->
+        <rect x="56" y="340" width="530" height="28" rx="14" fill="var(--brand-tonal-bg)" stroke="var(--brand-tonal-border)" stroke-width="1" />
+        <text x="321" y="358" text-anchor="middle" fill="var(--brand-tonal-text)" font-family="IBM Plex Mono, Noto Sans SC, monospace" font-size="11.5" font-weight="600">${lblSim}</text>
+      </svg>
+    `;
+  }
 
   /* ------------------------------------------------------------------------
      5. Transparent Pricing Data
@@ -1146,7 +1295,7 @@
   };
 
   /* ------------------------------------------------------------------------
-     6. High-Resolution Geographic Dotted World Map (Organic Silhouettes)
+     6. High-Resolution Geographic Dotted World Map
      ------------------------------------------------------------------------ */
   function pointInPoly(x, y, poly) {
     let inside = false;
@@ -1163,28 +1312,17 @@
     const svg = document.getElementById("dottedWorldMap");
     if (!svg) return;
 
-    // Stylized equirectangular continent polygons (0..100 x, 0..44 y) matching Teamily precision
     const continents = [
-      // North America
       [[6, 8], [16, 6], [28, 7], [31, 12], [26, 17], [22, 20], [18, 22], [15, 20], [11, 15], [7, 12]],
-      // Greenland
       [[32, 3], [40, 3], [38, 9], [33, 9]],
-      // South America
       [[22, 23], [29, 25], [32, 29], [28, 36], [25, 41], [23, 38], [21, 30]],
-      // Europe + UK
       [[44, 7], [55, 6], [58, 12], [53, 15], [46, 15], [43, 12]],
       [[42, 10], [44.5, 10], [44.5, 13], [42, 13]],
-      // Africa
       [[44, 16], [56, 16], [60, 21], [57, 29], [52, 36], [49, 35], [47, 26], [42, 21]],
-      // Asia + India + SE Asia
       [[57, 6], [78, 5], [88, 9], [85, 16], [78, 22], [73, 24], [70, 20], [66, 23], [62, 19], [57, 17], [56, 12]],
-      // Indonesia / Maritime SE Asia
       [[71, 25], [82, 25], [83, 27.5], [72, 27.5]],
-      // Japan
       [[84, 13], [87, 13], [86, 18], [83.5, 17]],
-      // Australia
       [[76, 29], [88, 29], [90, 35], [84, 38], [76, 36]],
-      // New Zealand
       [[92, 36], [94.5, 35], [94, 39], [91.5, 39]],
     ];
 
@@ -1192,19 +1330,17 @@
     for (let y = 3; y <= 41; y += 1.25) {
       for (let x = 4; x <= 96; x += 1.15) {
         if (continents.some((poly) => pointInPoly(x, y, poly))) {
-          const cx = (x * 10).toFixed(1);
-          const cy = (y * 10).toFixed(1);
-          dots.push(`<circle cx="${cx}" cy="${cy}" r="1.85" fill="currentColor" opacity="0.28" />`);
+          dots.push(`<circle cx="${(x * 10).toFixed(1)}" cy="${(y * 10).toFixed(1)}" r="1.85" fill="currentColor" opacity="0.28" />`);
         }
       }
     }
 
     const hubs = [
-      { x: 145, y: 162 }, // Los Angeles
-      { x: 446, y: 112 }, // London
-      { x: 775, y: 192 }, // Shenzhen
-      { x: 742, y: 262 }, // KL & Singapore
-      { x: 868, y: 355 }, // Sydney
+      { x: 145, y: 162 },
+      { x: 446, y: 112 },
+      { x: 775, y: 192 },
+      { x: 742, y: 262 },
+      { x: 868, y: 355 },
     ];
 
     const arcs = [
@@ -1215,20 +1351,20 @@
     ]
       .map(
         (d) =>
-          `<path d="${d}" fill="none" stroke="var(--mint-headline)" stroke-width="1.4" stroke-dasharray="4 5" opacity="0.6" style="animation: dashFlow 3.2s linear infinite;" />`
+          `<path d="${d}" fill="none" stroke="var(--brand-sky)" stroke-width="1.4" stroke-dasharray="4 5" opacity="0.58" style="animation: dashFlow 3.4s linear infinite;" />`
       )
       .join("");
 
     const hubNodes = hubs
       .map(
         (h) => `
-          <circle cx="${h.x}" cy="${h.y}" r="12" fill="var(--mint-brand)" opacity="0.18" />
-          <circle cx="${h.x}" cy="${h.y}" r="4.8" fill="var(--mint-headline)" />
+          <circle cx="${h.x}" cy="${h.y}" r="11" fill="var(--brand-primary)" opacity="0.18" />
+          <circle cx="${h.x}" cy="${h.y}" r="4.5" fill="var(--brand-sky)" />
         `
       )
       .join("");
 
-    svg.innerHTML = `<g style="color: var(--mint-headline)">${dots.join("")}</g>${arcs}${hubNodes}`;
+    svg.innerHTML = `<g style="color: var(--brand-sky)">${dots.join("")}</g>${arcs}${hubNodes}`;
   }
 
   /* ------------------------------------------------------------------------
@@ -1254,7 +1390,6 @@
       document.getElementById("valMissed").textContent = isZh ? `${missed} 通/周` : `${missed}/wk`;
       document.getElementById("valTicket").textContent = `${sym}${Math.round(ticketUsd * fx).toLocaleString()}`;
 
-      // Conservative 25% of missed callers convert when answered 24/7
       const recoveredAnnual = Math.round(missed * 52 * 0.25 * ticketUsd * fx);
       const dailyRev = Math.max(1, recoveredAnnual / 365);
       const paybackDays = Math.max(2, Math.round(hwCost / dailyRev));
@@ -1307,6 +1442,23 @@
   /* ------------------------------------------------------------------------
      8. Render Controllers
      ------------------------------------------------------------------------ */
+  function renderCompareTable() {
+    const tbody = document.getElementById("compareTableBody");
+    if (!tbody) return;
+    tbody.innerHTML = COMPARE_ROWS[state.lang]
+      .map(
+        (r) => `
+          <tr>
+            <td>${r.metric}</td>
+            <td class="col-fuma">${r.fuma}</td>
+            <td>${r.saas}</td>
+            <td>${r.cloud}</td>
+          </tr>
+        `
+      )
+      .join("");
+  }
+
   function populateModalSelects() {
     const opts = FORM_OPTIONS[state.lang];
     const indSel = document.getElementById("fIndustry");
@@ -1340,6 +1492,7 @@
     renderDemoStage();
     renderHighlights();
     renderHardwareStage();
+    renderCompareTable();
     renderPricing();
     renderRoiCalculator();
   }
@@ -1359,7 +1512,6 @@
 
     const phoneImg = document.getElementById("demoPhoneImg");
     phoneImg.src = flow.img;
-    phoneImg.classList.toggle("is-contain", Boolean(flow.contain));
 
     const feed = document.getElementById("demoFeed");
     feed.innerHTML = "";
@@ -1385,24 +1537,32 @@
     const stageEl = document.getElementById(`sim-stage-${rowIndex}`);
     if (!stageEl) return;
 
-    const imgCls = step.contain ? "is-contain" : "";
-    const visualContent = step.stats
-      ? `<div class="sim-stat-grid tabular">${step.stats
-          .map((s) => `<div class="sim-stat-box"><strong>${s.val}</strong><span>${s.lbl[lang]}</span></div>`)
-          .join("")}</div>`
-      : `<div class="sim-photo-box"><img class="${imgCls}" src="${step.img}" alt="${step.title[lang]}" loading="lazy" /></div>`;
+    const counter = `0${stepIdx + 1} / 0${chapter.steps.length}`;
+    const visualBlock = step.stats
+      ? `
+        <div class="sim-stats-hero">
+          <div class="sim-stats-top">
+            <span class="tonal-badge">${step.chip}</span>
+            <span class="tabular" style="font-family:var(--font-mono); font-size:12.5px; color:var(--text-tertiary);">${counter}</span>
+          </div>
+          <div class="sim-stat-grid tabular">
+            ${step.stats.map((s) => `<div class="sim-stat-box"><strong>${s.val}</strong><span>${s.lbl[lang]}</span></div>`).join("")}
+          </div>
+        </div>
+      `
+      : `
+        <div class="sim-media-hero">
+          <img src="${step.img}" alt="${step.title[lang]}" loading="lazy" />
+          <span class="sim-media-overlay-chip"><span class="status-dot" aria-hidden="true"></span>${step.chip}</span>
+          <span class="sim-media-counter tabular">${counter}</span>
+        </div>
+      `;
 
     stageEl.innerHTML = `
-      <div class="sim-stage-top">
-        <span class="sim-chip"><span class="pulse-dot"></span>${step.chip}</span>
-        <span style="font-family:var(--font-mono); font-size:11.5px; color:var(--text-tertiary);">0${stepIdx + 1} / 0${chapter.steps.length}</span>
-      </div>
-      <div class="sim-visual-split">
-        ${visualContent}
-        <div class="sim-panel">
-          <div class="sim-panel-title">${step.title[lang]}</div>
-          <p class="sim-panel-text">${step.text[lang]}</p>
-        </div>
+      ${visualBlock}
+      <div class="sim-caption-bar">
+        <div class="sim-panel-title">${step.title[lang]}</div>
+        <p class="sim-panel-text">${step.text[lang]}</p>
       </div>
     `;
 
@@ -1432,11 +1592,6 @@
       return `
         <article class="highlight-row ${reversed}">
           <div class="highlight-copy">
-            <div class="chapter-eyebrow">
-              <span class="chapter-num">${ch.num}</span>
-              <span class="chapter-line"></span>
-              <span class="chapter-tag">${ch.tag[lang]}</span>
-            </div>
             <h3 class="highlight-h3">${ch.title[lang]}</h3>
             <p class="highlight-desc">${ch.desc[lang]}</p>
             <div class="tonal-badges">${badgesHtml}</div>
@@ -1481,20 +1636,28 @@
 
     const frame = document.getElementById("hwVisualFrame");
     const imgEl = document.getElementById("hwStageImg");
-    let src = item.img;
-    let fullBleed = Boolean(item.fullBleed);
+    const bpEl = document.getElementById("hwBlueprintStage");
 
-    if (item.showSwatches) {
-      const entry = item.imgMap[state.color] || item.imgMap.trio;
-      src = entry.src;
-      fullBleed = entry.fullBleed;
-    } else if (state.hwTab === "specs") {
-      src = state.theme === "light" ? item.imgLight : item.imgDark;
-      fullBleed = false;
+    if (item.blueprint) {
+      frame.classList.remove("is-full-bleed");
+      imgEl.hidden = true;
+      bpEl.hidden = false;
+      bpEl.innerHTML = buildBlueprintSVG(state.lang);
+    } else {
+      bpEl.hidden = true;
+      imgEl.hidden = false;
+      let src = item.img;
+      let fullBleed = Boolean(item.fullBleed);
+
+      if (item.showSwatches) {
+        const entry = item.imgMap[state.color] || item.imgMap.trio;
+        src = entry.src;
+        fullBleed = entry.fullBleed;
+      }
+
+      frame.classList.toggle("is-full-bleed", fullBleed);
+      imgEl.src = src;
     }
-
-    frame.classList.toggle("is-full-bleed", fullBleed);
-    imgEl.src = src;
 
     document.getElementById("hwSpecGrid").innerHTML = copy.specs
       .map((s) => `<div class="spec-pill-card"><span>${s.k}</span><strong>${s.v}</strong></div>`)
@@ -1514,7 +1677,7 @@
     grid.innerHTML = region.cards
       .map((c) => {
         const feats = c.features[lang].map((f) => `<li>${f}</li>`).join("");
-        const btnCls = c.featured ? "btn-mint" : "btn-dark-pill";
+        const btnCls = c.featured ? "btn-primary" : "btn-secondary";
         return `
           <div class="price-card ${c.featured ? "is-featured" : ""}">
             <div>
@@ -1545,7 +1708,7 @@
       const html = document.documentElement;
       state.theme = state.theme === "dark" ? "light" : "dark";
       html.setAttribute("data-theme", state.theme);
-      renderHardwareStage(); // swaps dark/light dimension blueprint automatically!
+      renderHardwareStage();
     });
 
     const navEl = document.getElementById("mainNav");
@@ -1561,7 +1724,6 @@
       });
     });
 
-    // ROI Sliders
     ["sliderMissed", "sliderTicket", "sliderDevices", "sliderCloudFee"].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.addEventListener("input", renderRoiCalculator);
@@ -1606,16 +1768,34 @@
       const vidBtn = e.target.closest("[data-video]");
       if (vidBtn) {
         const type = vidBtn.getAttribute("data-video");
+        state.activeVideo = type;
         document.querySelectorAll("[data-video]").forEach((b) => b.classList.toggle("is-active", b === vidBtn));
         const video = document.getElementById("mainFilmVideo");
-        if (type === "flagship") {
-          video.poster = "./assets/images/fuma-brand-poster.jpg";
-          video.src = "./assets/videos/fuma-promo-flagship.mp4";
-        } else {
-          video.poster = "./assets/images/live-matrix-poster.jpg";
-          video.src = "./assets/videos/live-matrix-demo.mp4";
-        }
+        video.poster = "./assets/images/fuma-film-poster-vertical.jpg";
+        video.src = type === "flagship" ? "./assets/videos/fuma-promo-flagship.mp4" : "./assets/videos/live-matrix-demo.mp4";
         video.load();
+        return;
+      }
+
+      const seekBtn = e.target.closest("[data-seek]");
+      if (seekBtn) {
+        const sec = Number(seekBtn.getAttribute("data-seek"));
+        const video = document.getElementById("mainFilmVideo");
+        if (state.activeVideo !== "flagship") {
+          state.activeVideo = "flagship";
+          document.querySelectorAll("[data-video]").forEach((b) => b.classList.toggle("is-active", b.getAttribute("data-video") === "flagship"));
+          video.src = "./assets/videos/fuma-promo-flagship.mp4";
+          video.load();
+        }
+        const jump = () => {
+          video.currentTime = sec;
+          video.play().catch(() => {});
+        };
+        if (video.readyState >= 1) {
+          jump();
+        } else {
+          video.addEventListener("loadedmetadata", jump, { once: true });
+        }
         return;
       }
 
@@ -1650,11 +1830,16 @@
     document.getElementById("demoReplayBtn").addEventListener("click", () => renderDemoStage());
 
     const ptt = document.getElementById("pttHoldBtn");
+    const hwFrame = document.getElementById("phoneHardwareFrame");
     ptt.addEventListener("click", () => {
       ptt.classList.add("is-pressed");
+      hwFrame.classList.add("is-triggered");
       state.demoMode = "aikey";
       renderDemoStage();
-      setTimeout(() => ptt.classList.remove("is-pressed"), 650);
+      setTimeout(() => {
+        ptt.classList.remove("is-pressed");
+        hwFrame.classList.remove("is-triggered");
+      }, 1100);
     });
 
     const modal = document.getElementById("demoModal");
