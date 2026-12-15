@@ -135,9 +135,9 @@ html[data-theme="light"] {
   --ambient-section: radial-gradient(ellipse 70% 50% at 50% 50%, rgba(0, 128, 236, 0.06) 0%, rgba(244, 248, 255, 0) 75%);
   --ambient-cta: radial-gradient(ellipse 85% 80% at 50% 22%, rgba(0, 128, 236, 0.12) 0%, rgba(255, 255, 255, 0.98) 78%);
 
-  --shadow-card: 0 20px 46px rgba(9, 21, 41, 0.08), 0 2px 8px rgba(9, 21, 41, 0.04);
-  --shadow-btn: 0 6px 16px rgba(9, 21, 41, 0.14);
-  --shadow-float: 0 22px 48px rgba(9, 21, 41, 0.14);
+  --shadow-card: 0 20px 46px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-btn: 0 6px 16px rgba(0, 0, 0, 0.14);
+  --shadow-float: 0 22px 48px rgba(0, 0, 0, 0.14);
 }
 
 *,
@@ -602,6 +602,12 @@ html[data-theme="light"] #themeIconSun {
   will-change: transform;
 }
 
+html[data-theme="light"] .hero-hardware-stage {
+  background: #edf4fd;
+  border-color: rgba(0, 102, 199, 0.16);
+  box-shadow: 0 28px 66px rgba(0, 0, 0, 0.1);
+}
+
 .hero-hardware-stage img {
   width: 100%;
   height: 100%;
@@ -615,6 +621,10 @@ html[data-theme="light"] #themeIconSun {
   pointer-events: none;
 }
 
+html[data-theme="light"] .hero-stage-vignette {
+  background: radial-gradient(ellipse 82% 78% at 50% 50%, transparent 66%, rgba(223, 236, 252, 0.42) 100%);
+}
+
 .hero-float-spec {
   position: absolute;
   padding: 10px 14px;
@@ -626,6 +636,10 @@ html[data-theme="light"] #themeIconSun {
   min-width: 164px;
 }
 
+html[data-theme="light"] .hero-float-spec {
+  background: rgba(255, 255, 255, 0.9);
+}
+
 .hero-float-spec strong {
   display: block;
   font-family: var(--font-mono);
@@ -635,11 +649,19 @@ html[data-theme="light"] #themeIconSun {
   line-height: 1.15;
 }
 
+html[data-theme="light"] .hero-float-spec strong {
+  color: #0066c7;
+}
+
 .hero-float-spec span {
   display: block;
   font-size: 12.5px;
   color: #c9d8ec;
   margin-top: 3px;
+}
+
+html[data-theme="light"] .hero-float-spec span {
+  color: #364c6b;
 }
 
 .spec-tl { top: 24px; left: 24px; }
@@ -848,16 +870,53 @@ html[data-theme="light"] .mode-pill.is-active {
 .agent-avatar {
   width: 38px;
   height: 38px;
-  border-radius: 50%;
+  border-radius: 12px;
   background: var(--brand-tonal-bg);
-  border: 1px solid var(--brand-tonal-border);
   color: var(--brand-sky);
   display: grid;
   place-items: center;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: 12.5px;
   flex-shrink: 0;
+}
+
+.agent-avatar svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.mode-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.pill-ico {
+  flex-shrink: 0;
+  opacity: 0.88;
+}
+
+.bento-copy-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.bento-icon-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--brand-tonal-bg);
+  color: var(--brand-sky);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.bento-icon-badge svg {
+  width: 20px;
+  height: 20px;
+  display: block;
 }
 
 .agent-thread-meta {
@@ -2587,7 +2646,7 @@ html[data-theme="light"] .bento-card {
 html[data-theme="light"] .map-pin-badge {
   background: rgba(255, 255, 255, 0.96);
   color: #091529;
-  box-shadow: 0 8px 20px rgba(9, 21, 41, 0.12);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
 .wave-summary-grid {

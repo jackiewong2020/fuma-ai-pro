@@ -10,8 +10,8 @@
   document.body.classList.add("js-ready");
 
   const state = {
-    lang: "en",
-    theme: "dark",
+    lang: "zh",
+    theme: "light",
     demoMode: "receptionist",
     xrayHotspot: "screen",
     hwTab: "finishes",
@@ -20,7 +20,7 @@
     cfgFinish: "obsidian",
     cfgTier: "pro",
     cfgLang: "en-global",
-    pricingRegion: "global",
+    pricingRegion: "china",
     roiMode: "calls",
     activeVideo: "flagship",
     simSteps: [0, 0, 0, 0, 0],
@@ -58,6 +58,7 @@
       hspec_1: "Natural Voice Barge-In",
       hspec_2: "Wide Desk Canvas · 90Hz",
       hspec_3: "Verified Store Pickup Rate",
+      hspec_4_val: "$0 / mo",
       hspec_4: "Hardware Owned Outright",
       sim_h2: 'Hear &amp; Press <span class="accent-text">FUMA F1 PRO</span> Live',
       sim_sub: "Play an interactive simulated AI receptionist call with real-time 60fps acoustic spectrum, or press and hold the Side Physical AI Key to dispatch agents instantly.",
@@ -297,12 +298,13 @@
       nav_cta: "体验 30 秒 AI 通话",
       hero_line1: "专职商业 AI 增长手机",
       hero_line2: "一台独立终端，24 小时统筹你的接单、短视频与线索成交",
-      hero_sub: "<strong>侧边独立物理 AI 键。24/7 漏接来电自动接听。真机防封多开矩阵。</strong> 一次买断实体商业专机，<strong>$0 月度 SaaS 订阅费</strong>。",
+      hero_sub: "<strong>侧边独立物理 AI 键。24/7 漏接来电自动接听。真机防封多开矩阵。</strong> 一次买断实体商业专机，<strong>¥0 月度 SaaS 订阅费</strong>。",
       hero_cta_primary: "立即体验实时声波通话模拟",
       hero_cta_secondary: "定制配机 F1 PRO · ¥3,980 起",
       hspec_1: "拟人语音随时打断",
       hspec_2: "商务宽屏视野 · 90Hz",
       hspec_3: "深圳实测门店接通率",
+      hspec_4_val: "¥0 / 月",
       hspec_4: "实体买断零 SaaS 月租",
       sim_h2: '现场听声与按压：<span class="accent-text">FUMA F1 PRO</span> 交互台',
       sim_sub: "点击播放带 60fps 实时声波与字幕流式输出的模拟接单通话，或直接长按右侧「物理 AI 侧键」感受一键调度全套业务。",
@@ -609,7 +611,8 @@
      ------------------------------------------------------------------------ */
   const INDUSTRIES = {
     clinic: {
-      img: "./assets/images/fuma-10x-clinic.jpg",
+      img: "./assets/images/fuma-daylight-reception.jpg",
+      imgDark: "./assets/images/fuma-10x-clinic.jpg",
       formIdx: 0,
       en: {
         badge: "DENTAL · MEDSPA · AESTHETIC CLINICS",
@@ -795,7 +798,8 @@
      ------------------------------------------------------------------------ */
   const DEMO_FLOWS = {
     receptionist: {
-      img: "./assets/images/fuma-10x-clinic.jpg",
+      img: "./assets/images/fuma-daylight-reception.jpg",
+      imgDark: "./assets/images/fuma-10x-clinic.jpg",
       en: {
         title: "24/7 Missed-Call AI Receptionist",
         sub: "After-hours dental & medspa call answered in 0.48s — zero lost bookings",
@@ -1054,7 +1058,7 @@
         {
           tab: { en: "Incoming Call", zh: "来电触发" },
           chip: "AFTER-HOURS DESK · LIVE",
-          img: "./assets/images/fuma-10x-clinic.jpg",
+          img: "./assets/images/fuma-daylight-reception.jpg",
           title: { en: "Zero Missed After-Hours Calls", zh: "下班后无人接听自动无缝接管" },
           text: {
             en: "Keep your existing clinic or store number—simply forward unanswered calls to FUMA F1 PRO in 3 minutes.",
@@ -1130,7 +1134,7 @@
         {
           tab: { en: "Partner Kit", zh: "代理交付" },
           chip: "AGENCY FLEET READY",
-          img: "./assets/images/fuma-blue-unboxing-agency.jpg",
+          img: "./assets/images/fuma-daylight-unboxing.jpg",
           title: { en: "10-Device Fleet, 1 Operator", zh: "1 人轻松统筹 10 台矩阵机" },
           text: {
             en: "Replace tangled DIY 50-phone racks with bloated batteries—one operator oversees high-converting AI phones effortlessly.",
@@ -2004,9 +2008,24 @@
     document.getElementById("xrayWhy").textContent = copy.why;
   }
 
+  function syncThemeVisuals() {
+    const isLight = state.theme === "light";
+    const heroImg = document.getElementById("heroStageImg");
+    if (heroImg) {
+      heroImg.src = isLight ? "./assets/images/fuma-daylight-hero.jpg" : "./assets/images/fuma-10x-hero-keynote.jpg";
+    }
+    const unboxImg = document.getElementById("unboxBannerImg");
+    if (unboxImg) {
+      unboxImg.src = isLight ? "./assets/images/fuma-daylight-unboxing.jpg" : "./assets/images/fuma-blue-unboxing-agency.jpg";
+    }
+    const tc = document.querySelector('meta[name="theme-color"]');
+    if (tc) tc.setAttribute("content", isLight ? "#ffffff" : "#050911");
+  }
+
   function renderIndustryStage() {
     const ind = INDUSTRIES[state.industry];
     const copy = ind[state.lang];
+    const resolvedImg = state.theme === "dark" && ind.imgDark ? ind.imgDark : ind.img;
     document.querySelectorAll("#industryTabs .mode-pill").forEach((b) => {
       b.classList.toggle("is-active", b.getAttribute("data-ind") === state.industry);
     });
@@ -2015,7 +2034,7 @@
     if (!el) return;
     el.innerHTML = `
       <div class="ind-media-col">
-        <img src="${ind.img}" alt="${copy.title}" loading="lazy" />
+        <img src="${resolvedImg}" alt="${copy.title}" loading="lazy" />
         <div class="ind-payback-overlay tabular">
           <strong>${copy.paybackVal}</strong>
           <span>${copy.paybackSub}</span>
@@ -2218,7 +2237,16 @@
     stopLiveCallSimulation(true);
     const dict = I18N[state.lang];
     document.documentElement.lang = state.lang === "zh" ? "zh-CN" : "en";
+    document.title =
+      state.lang === "zh"
+        ? "福马 AI 手机 F1 PRO — 专职商业 AI 增长手机｜24/7 接单、短视频与线索成交"
+        : "FUMA AI F1 PRO — The Commercial AI Phone That Runs Your Calls, Content & Sales 24/7";
     document.getElementById("langLabel").textContent = dict.langLabel;
+
+    const acTag = document.getElementById("acousticSpeakerTag");
+    if (acTag && !state.callPlaying && !state.pttActive) {
+      acTag.textContent = state.lang === "zh" ? "就绪 · 点击播放" : "READY · CLICK PLAY";
+    }
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const k = el.getAttribute("data-i18n");
@@ -2254,7 +2282,7 @@
     document.getElementById("demoCanvasSub").textContent = data.sub;
     document.getElementById("demoLatencyPill").textContent = data.pill;
     document.getElementById("demoComposerPrompt").textContent = data.prompt;
-    document.getElementById("demoPhoneImg").src = flow.img;
+    document.getElementById("demoPhoneImg").src = state.theme === "dark" && flow.imgDark ? flow.imgDark : flow.img;
     document.getElementById("ownerPushToast").hidden = true;
 
     const feed = document.getElementById("demoFeed");
@@ -2600,6 +2628,9 @@
       const html = document.documentElement;
       state.theme = state.theme === "dark" ? "light" : "dark";
       html.setAttribute("data-theme", state.theme);
+      syncThemeVisuals();
+      renderDemoStage();
+      renderIndustryStage();
       renderHardwareStage();
     });
 
@@ -2871,16 +2902,23 @@
     }, 5600);
   }
 
-  // Allow direct shareable ?lang=zh and ?theme=light links
+  // Default is Chinese Light mode; allow direct shareable ?lang=en|zh and ?theme=dark|light links
   const urlParams = new URLSearchParams(window.location.search);
-  if (urlParams.get("lang") === "zh") {
+  const qLang = urlParams.get("lang");
+  if (qLang === "en") {
+    state.lang = "en";
+    state.pricingRegion = "global";
+  } else if (qLang === "zh") {
     state.lang = "zh";
     state.pricingRegion = "china";
   }
-  if (urlParams.get("theme") === "light") {
-    state.theme = "light";
-    document.documentElement.setAttribute("data-theme", "light");
+
+  const qTheme = urlParams.get("theme");
+  if (qTheme === "dark" || qTheme === "light") {
+    state.theme = qTheme;
   }
+  document.documentElement.setAttribute("data-theme", state.theme);
+  syncThemeVisuals();
 
   buildDottedWorldMap();
   bindEvents();
