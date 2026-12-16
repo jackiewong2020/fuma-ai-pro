@@ -843,9 +843,9 @@
               <p data-i18n="proof_quote_text">
                 “Every business owner needs a sales agent like this—through real-time AI sales coaching, it turns an ordinary intern into a top-performing closer.”
               </p>
-              <footer data-i18n="proof_quote_author">
+              <cite class="proof-quote-author" data-i18n="proof_quote_author">
                 — Jiawei · Verified Enterprise Buyer · Dec 4, 2026
-              </footer>
+              </cite>
             </blockquote>
           </article>
 
@@ -936,7 +936,7 @@
         <div class="film-cinema-grid" data-reveal>
           <div class="film-phone-stage">
             <div class="film-vertical-bezel">
-              <video id="mainFilmVideo" controls playsinline preload="metadata" poster="./assets/images/fuma-film-poster-vertical.jpg">
+              <video id="mainFilmVideo" controls playsinline preload="none" poster="./assets/images/fuma-film-poster-vertical.jpg">
                 <source src="./assets/videos/fuma-promo-flagship.mp4" type="video/mp4" />
               </video>
             </div>
@@ -1268,6 +1268,7 @@
       <div class="sticky-dock-actions">
         <a class="btn-pill btn-pill-sm btn-secondary" href="#demo" data-i18n="dock_sim">Hear Simulator</a>
         <button class="btn-pill btn-pill-sm btn-primary" type="button" data-open-modal="call" data-i18n="dock_order">Reserve / 30s Call</button>
+        <button class="sticky-dock-close" id="stickyDockClose" type="button" aria-label="Dismiss quick bar" title="关闭快捷条">×</button>
       </div>
     </div>
   </div>

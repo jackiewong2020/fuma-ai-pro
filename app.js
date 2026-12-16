@@ -32,6 +32,7 @@
     targetWaveEnergy: 0.16,
     customModalConfig: "",
     countersAnimated: false,
+    dockDismissed: false,
   };
 
   let callTimers = [];
@@ -2301,14 +2302,15 @@
   function renderCompareTable() {
     const tbody = document.getElementById("compareTableBody");
     if (!tbody) return;
+    const dict = I18N[state.lang];
     tbody.innerHTML = COMPARE_ROWS[state.lang]
       .map(
         (r) => `
           <tr>
             <td>${r.metric}</td>
-            <td class="col-fuma">${r.fuma}</td>
-            <td>${r.saas}</td>
-            <td>${r.cloud}</td>
+            <td class="col-fuma" data-label="${dict.cmp_col_fuma}">${r.fuma}</td>
+            <td data-label="${dict.cmp_col_saas}">${r.saas}</td>
+            <td data-label="${dict.cmp_col_cloud}">${r.cloud}</td>
           </tr>
         `
       )
@@ -2596,17 +2598,22 @@
         if (progressEl) progressEl.style.width = `${Math.min(100, (scrollTop / maxScroll) * 100).toFixed(2)}%`;
 
         if (dockEl) {
-          const pastHero = scrollTop > 680;
-          const pricingSec = document.getElementById("pricing");
-          const cfgEl = document.querySelector(".configurator-card");
-          const ctaEl = document.querySelector(".cta-banner-section");
-          const inConfigurator = pricingSec && cfgEl
-            ? pricingSec.getBoundingClientRect().top < window.innerHeight - 80 && cfgEl.getBoundingClientRect().bottom > 80
-            : false;
-          const inBottomCta = ctaEl
-            ? ctaEl.getBoundingClientRect().top < window.innerHeight - 40
-            : scrollTop > maxScroll - 480;
-          dockEl.classList.toggle("is-visible", pastHero && !inConfigurator && !inBottomCta);
+          if (state.dockDismissed) {
+            dockEl.classList.remove("is-visible");
+          } else {
+            const pastHero = scrollTop > 720;
+            const isOverlappingInteractive = ["demo", "industries", "pricing"].some((id) => {
+              const sec = document.getElementById(id);
+              if (!sec) return false;
+              const r = sec.getBoundingClientRect();
+              return r.top < window.innerHeight - 60 && r.bottom > 110;
+            });
+            const ctaEl = document.querySelector(".cta-banner-section");
+            const inBottomCta = ctaEl
+              ? ctaEl.getBoundingClientRect().top < window.innerHeight - 40
+              : scrollTop > maxScroll - 480;
+            dockEl.classList.toggle("is-visible", pastHero && !isOverlappingInteractive && !inBottomCta);
+          }
         }
 
         let activeId = "";
@@ -2955,6 +2962,15 @@
         openModal(modalTrig.getAttribute("data-open-modal"), modalTrig.getAttribute("data-plan-summary") || "");
       }
     });
+
+    const dockCloseBtn = document.getElementById("stickyDockClose");
+    if (dockCloseBtn) {
+      dockCloseBtn.addEventListener("click", () => {
+        state.dockDismissed = true;
+        const d = document.getElementById("stickyDock");
+        if (d) d.classList.remove("is-visible");
+      });
+    }
 
     const modal = document.getElementById("demoModal");
     const closeModal = () => modal.classList.remove("is-open");

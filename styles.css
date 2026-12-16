@@ -210,6 +210,10 @@ a {
   text-underline-offset: 3px;
 }
 
+section[id] {
+  scroll-margin-top: 84px;
+}
+
 .tabular {
   font-variant-numeric: tabular-nums;
 }
@@ -1472,8 +1476,8 @@ html[data-theme="light"] .phone-hardware-frame {
 .xray-pin {
   position: absolute;
   transform: translate(-50%, -50%);
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   border: 2px solid rgba(255, 255, 255, 0.85);
   background: rgba(8, 14, 26, 0.88);
@@ -1486,6 +1490,12 @@ html[data-theme="light"] .phone-hardware-frame {
   cursor: pointer;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.52);
   transition: transform 0.2s var(--ease-out), background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.xray-pin::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
 }
 
 .xray-pin:hover,
@@ -2576,7 +2586,9 @@ html[data-theme="light"] .bento-card {
   line-height: 1.6;
 }
 
-.proof-quote footer {
+.proof-quote .proof-quote-author {
+  display: block;
+  font-style: normal;
   margin-top: 10px;
   font-family: var(--font-mono);
   font-size: 12.5px;
@@ -3647,6 +3659,48 @@ html[data-theme="light"] .price-card.is-featured {
   flex-shrink: 0;
 }
 
+.sticky-dock-close {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border-main);
+  background: var(--bg-elevated);
+  color: var(--text-tertiary);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  font-size: 17px;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+
+.sticky-dock-close::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+}
+
+.sticky-dock-close:hover {
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+/* Laptop 13" (e.g. 1280x720) vertical breathing room */
+@media (max-height: 780px) and (min-width: 1081px) {
+  .hero-keynote-section {
+    padding: 28px 0 44px;
+  }
+  .hero-stage-wrap {
+    margin-top: 20px;
+    max-width: 980px;
+  }
+  .sticky-dock {
+    display: none !important;
+  }
+}
+
 /* ==========================================================================
    14. Modal Dialog
    ========================================================================== */
@@ -3848,9 +3902,17 @@ html[data-theme="light"] .price-card.is-featured {
     display: none;
   }
   .lang-toggle {
-    padding: 0 10px;
+    padding: 0 11px;
     font-size: 12.5px;
-    height: 36px;
+    height: 44px;
+  }
+  .theme-toggle,
+  .mobile-menu-btn {
+    width: 44px;
+    height: 44px;
+  }
+  .brand-lockup {
+    min-height: 44px;
   }
   .nav-links {
     display: none;
@@ -3898,11 +3960,90 @@ html[data-theme="light"] .price-card.is-featured {
     flex-wrap: nowrap;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    padding-bottom: 6px;
+    padding: 0 28px 6px 0;
     scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(90deg, #000 0%, #000 88%, transparent 100%);
   }
   .mode-pill-bar::-webkit-scrollbar {
     display: none;
+  }
+  .mode-pill {
+    min-height: 44px;
+    flex-shrink: 0;
+  }
+  #pricingRegionTabs {
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow-x: visible;
+    padding-right: 0;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .sync-tablist {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: center;
+    gap: 6px;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .sync-tablist::-webkit-scrollbar {
+    display: none;
+  }
+  .sync-tab {
+    min-width: 44px;
+    height: 44px;
+    padding: 0 12px;
+    flex-shrink: 0;
+  }
+  .sync-tab.is-active {
+    padding: 0 14px;
+    font-size: 12.5px;
+  }
+  .swatch-btn,
+  .btn-voice-sim,
+  .demo-play-btn {
+    min-height: 44px;
+  }
+  .demo-composer {
+    height: auto;
+    padding: 10px 12px;
+    border-radius: 16px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .demo-composer-text {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.48;
+    flex: 1 1 200px;
+  }
+  .sim-icon-btn {
+    width: 40px;
+    height: 40px;
+  }
+  .sim-tab-btn {
+    min-height: 40px;
+    padding: 0 12px;
+  }
+  .xray-pin {
+    width: 38px;
+    height: 38px;
+  }
+  .sticky-dock {
+    bottom: 12px;
+  }
+  .sticky-dock-inner {
+    padding: 8px 10px 8px 16px;
+  }
+  .sticky-dock-actions .btn-primary {
+    min-height: 44px;
+  }
+  .sticky-dock-close {
+    width: 36px;
+    height: 36px;
   }
   .demo-browser-shell,
   .demo-body,
@@ -4007,6 +4148,76 @@ html[data-theme="light"] .price-card.is-featured {
   .sticky-dock-info span,
   .sticky-dock-actions .btn-secondary {
     display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .compare-table-scroll {
+    overflow-x: visible;
+  }
+  .compare-table,
+  .compare-table tbody {
+    display: block;
+    width: 100%;
+  }
+  .compare-table thead {
+    display: none;
+  }
+  .compare-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .compare-table tbody tr:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .compare-table td {
+    display: block;
+    padding: 0;
+    border: none;
+    white-space: normal;
+  }
+  .compare-table td:first-child {
+    grid-column: 1 / -1;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text-primary);
+    white-space: normal;
+  }
+  .compare-table td.col-fuma {
+    grid-column: 1 / -1;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+  .compare-table td.col-fuma::before {
+    content: attr(data-label);
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--brand-sky);
+    margin-bottom: 2px;
+  }
+  .compare-table td:nth-child(3),
+  .compare-table td:nth-child(4) {
+    background: var(--bg-main);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .compare-table td:nth-child(3)::before,
+  .compare-table td:nth-child(4)::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-tertiary);
+    margin-bottom: 3px;
   }
 }
 
