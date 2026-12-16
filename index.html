@@ -108,7 +108,7 @@
           </h1>
 
           <p class="hero-sub" data-i18n-html="hero_sub">
-            <strong>侧边独立物理 AI 键。24/7 漏接来电自动接听。真机防封多开矩阵。</strong> 一次买断实体商业专机，<strong>¥0 月度 SaaS 订阅费</strong>。
+            <strong>侧边物理 AI 键 · 24/7 自动接听预约 · 真机双卡防封矩阵。</strong><br class="hero-br" />实体买断零 SaaS 月租，预装最高价值 <strong>¥4,500</strong> AI 通话积分。
           </p>
 
           <div class="hero-ctas">
@@ -129,6 +129,13 @@
               <span data-i18n="hero_cta_secondary">定制配机 F1 PRO · ¥3,980 起</span>
             </a>
           </div>
+
+          <ul class="hero-trust-bar" aria-label="Core Guarantees">
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="htrust_1">深圳实测 44.83% 接通率</span></li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="htrust_2">10 分钟不换号上线</span></li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="htrust_3">1v1 远程专家包教会</span></li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="htrust_4">1 年硬件坏机直接换新</span></li>
+          </ul>
         </div>
 
         <!-- Iconic 3D-Tilt Hardware Keynote Showcase (Theme-Adaptive Daylight & Obsidian) -->
@@ -827,8 +834,8 @@
                 <span data-i18n="pk_3">AI-Qualified Hot Leads</span>
               </div>
               <div class="proof-kpi">
-                <strong data-count="14" data-format="usd">~$14</strong>
-                <span data-i18n="pk_4">Total Credit Spend (~¥98)</span>
+                <strong id="proofCostKpi" data-count="98" data-format="cost">~¥98</strong>
+                <span data-i18n="pk_4">全部积分耗费 · 约 ¥4.7/意向</span>
               </div>
             </div>
 
@@ -1024,22 +1031,33 @@
             </div>
 
             <div class="cfg-group">
-              <div class="cfg-label" data-i18n="cfg_step3">3. Pre-Loaded Voice &amp; Compliance Pack</div>
+              <div class="cfg-label" data-i18n="cfg_step3">3. 预装语音与地区合规剧本包</div>
               <div class="cfg-lang-pills" id="cfgLangBtns">
-                <button class="mode-pill mode-pill-sm is-active" type="button" data-cfg-lang="en-global" data-i18n="cfgl_1">English (US / UK / AU / SG)</button>
-                <button class="mode-pill mode-pill-sm" type="button" data-cfg-lang="bilingual" data-i18n="cfgl_2">Bilingual Mandarin + English</button>
-                <button class="mode-pill mode-pill-sm" type="button" data-cfg-lang="sea" data-i18n="cfgl_3">Malay + English + Mandarin</button>
+                <button class="mode-pill mode-pill-sm is-active" type="button" data-cfg-lang="bilingual" data-i18n="cfgl_2">中文普通话 + 中英双语（国内门店 &amp; 华人首选）</button>
+                <button class="mode-pill mode-pill-sm" type="button" data-cfg-lang="en-global" data-i18n="cfgl_1">纯正英语（美 / 英 / 澳 / 新出海）</button>
+                <button class="mode-pill mode-pill-sm" type="button" data-cfg-lang="sea" data-i18n="cfgl_3">马来语 + 英语 + 中文三语</button>
               </div>
+            </div>
+
+            <div class="cfg-value-note" id="cfgValueNote">
+              价值拆解：单买 30,000 积分官方价即值 ¥4,500 → 本单 12+256GB 旗舰专机折合仅 ¥1,480（约可打通 500 小时 AI 通话）
             </div>
 
             <div class="cfg-summary-bar tabular">
               <div>
-                <div class="cfg-total-price" id="cfgTotalPrice">$899</div>
-                <div class="cfg-total-sub" id="cfgTotalSub">One-time · 35,000 Credits · $0/mo SaaS</div>
+                <div class="cfg-total-price" id="cfgTotalPrice">¥5,980</div>
+                <div class="cfg-total-sub" id="cfgTotalSub">门店热销旗舰版 · 含 30,000 AI 积分 · 零月租买断</div>
               </div>
               <button class="btn-pill btn-primary" id="cfgReserveBtn" type="button" data-i18n="cfg_cta">
-                Reserve This Build →
+                锁定此配置并预约演示 →
               </button>
+            </div>
+
+            <div class="cfg-guarantee-bar">
+              <span data-i18n="cfg_g1">✓ 10 分钟不换号呼转上线</span>
+              <span data-i18n="cfg_g2">✓ 1v1 远程专家包教会</span>
+              <span data-i18n="cfg_g3">✓ 1 年硬件坏机直接换新</span>
+              <span data-i18n="cfg_g4">✓ 深圳直发 / 全球 DHL 达</span>
             </div>
           </div>
         </div>

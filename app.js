@@ -19,7 +19,7 @@
     industry: "clinic",
     cfgFinish: "obsidian",
     cfgTier: "pro",
-    cfgLang: "en-global",
+    cfgLang: "bilingual",
     pricingRegion: "china",
     roiMode: "calls",
     activeVideo: "flagship",
@@ -52,9 +52,13 @@
       nav_cta: "Try 30s AI Call",
       hero_line1: "The Commercial AI Phone",
       hero_line2: "One Dedicated Device Running Your Calls, Content & Sales 24/7",
-      hero_sub: "<strong>Physical Side AI Key. 24/7 Missed-Call Receptionist. Native Anti-Ban Matrix.</strong> Engineered as dedicated commercial desk hardware with <strong>$0 monthly SaaS rent</strong>.",
+      hero_sub: '<strong>Physical Side AI Key · 24/7 Missed-Call Receptionist · Native Anti-Ban Matrix.</strong><br class="hero-br" />Own dedicated commercial hardware outright with <strong>$0 monthly SaaS rent</strong> and up to 35,000 credits pre-loaded.',
       hero_cta_primary: "Hear Live AI Call Simulator",
       hero_cta_secondary: "Configure F1 PRO · $599",
+      htrust_1: "44.83% Verified Store Pickup",
+      htrust_2: "10-Min Keep-Your-Number Setup",
+      htrust_3: "1-on-1 Remote Onboarding",
+      htrust_4: "1-Year Express Replacement",
       hspec_1: "Natural Voice Barge-In",
       hspec_2: "Wide Desk Canvas · 90Hz",
       hspec_3: "Verified Store Pickup Rate",
@@ -183,7 +187,7 @@
       pk_1: "Calls Completed",
       pk_2: "Pickup Rate (654)",
       pk_3: "AI-Qualified Hot Leads",
-      pk_4: "Total Credit Spend (~¥98)",
+      pk_4: "Total Credit Spend (~$0.67/lead)",
       proof_quote_text: '“Every business owner needs a sales agent like this—through real-time AI sales coaching, it turns an ordinary intern into a top-performing closer.”',
       proof_quote_author: "— Jiawei · Verified Enterprise Buyer · Dec 4, 2026",
       cmp_title: "Why Merchants Switch to Dedicated Hardware",
@@ -231,6 +235,10 @@
       cfgl_3: "Malay + English + Mandarin",
       cfg_ship_note: "Global Express · 1-Yr Replacement",
       cfg_cta: "Reserve This Build →",
+      cfg_g1: "✓ 10-Min Call-Forward Setup",
+      cfg_g2: "✓ 1-on-1 Remote Onboarding",
+      cfg_g3: "✓ 1-Year Express Replacement",
+      cfg_g4: "✓ Tracked DHL/FedEx Worldwide",
       roi_title: "Interactive Payback & Savings Calculator",
       roi_tab_calls: "Missed-Call Recovery",
       roi_tab_fleet: "Cloud-Phone Fleet Math",
@@ -298,9 +306,13 @@
       nav_cta: "体验 30 秒 AI 通话",
       hero_line1: "专职商业 AI 增长手机",
       hero_line2: "一台独立终端，24 小时统筹你的接单、短视频与线索成交",
-      hero_sub: "<strong>侧边独立物理 AI 键。24/7 漏接来电自动接听。真机防封多开矩阵。</strong> 一次买断实体商业专机，<strong>¥0 月度 SaaS 订阅费</strong>。",
+      hero_sub: '<strong>侧边物理 AI 键 · 24/7 自动接听预约 · 真机双卡防封矩阵。</strong><br class="hero-br" />实体买断零 SaaS 月租，预装最高价值 <strong>¥4,500</strong> AI 通话积分。',
       hero_cta_primary: "立即体验实时声波通话模拟",
       hero_cta_secondary: "定制配机 F1 PRO · ¥3,980 起",
+      htrust_1: "深圳实测 44.83% 接通率",
+      htrust_2: "10 分钟不换号上线",
+      htrust_3: "1v1 远程专家包教会",
+      htrust_4: "1 年硬件坏机直接换新",
       hspec_1: "拟人语音随时打断",
       hspec_2: "商务宽屏视野 · 90Hz",
       hspec_3: "深圳实测门店接通率",
@@ -333,7 +345,7 @@
       ptt_btn_label: "按住侧边物理 AI 键（对讲体验）",
       ptt_btn_listening: "正在拾音… 松开立即调度",
       dock_caption: "长按按钮或按住空格键体验实体按键直达。彻底隔离您的私人主力手机。",
-      manifesto_text: '欧美语音软件每月烧掉 <span>$1,500 月租</span>，员工却懒得登录后台。实体商业 AI 专机直接摆在门店前台，全年 <span>365 天不间断接单成交。</span>',
+      manifesto_text: '雇 1 名电销或前台每月烧掉 <span>¥6,000+</span>，海外语音 SaaS 月租高达 <span>$1,500</span>。一台实体 AI 专机摆上前台，全年 <span>365 天不离职接单成交。</span>',
       mf_1: "对比海外云语音 + CRM 订阅体系，首年综合成本直降 70%",
       mf_2: "物理双卡 4G 真机芯片，彻底规避 2026 云手机虚拟环境 0 播放封号",
       mf_3: "保留原门店号码，10 分钟零代码呼叫转移即可上线运行",
@@ -429,7 +441,7 @@
       pk_1: "总呼叫通数",
       pk_2: "实测接通率 (654通)",
       pk_3: "AI 初筛高意向线索",
-      pk_4: "全部积分耗费 (~¥98)",
+      pk_4: "全部积分耗费 · 约 ¥4.7/意向",
       proof_quote_text: "“这产品太棒了！很多老板都需要，通过智能体的销售提示分析模式，直接把一个实习生打造成金牌销售。”",
       proof_quote_author: "—— 嘉伟先生 · 企业主真实好评 · 2026.12.4",
       cmp_title: "为什么实体老板和跨境团队都在换专用硬件",
@@ -472,11 +484,15 @@
       cfg_step1: "1. 选择商务机身配色",
       cfg_step2: "2. 选择硬件与预装积分版本",
       cfg_step3: "3. 预装语音与地区合规剧本包",
-      cfgl_1: "纯正英语（美 / 英 / 澳 / 新）",
-      cfgl_2: "中英双语（马/新/美/澳华人首选）",
+      cfgl_1: "纯正英语（美 / 英 / 澳 / 新出海）",
+      cfgl_2: "中文普通话 + 中英双语（国内门店 & 华人首选）",
       cfgl_3: "马来语 + 英语 + 中文三语",
       cfg_ship_note: "全球快递直达 · 1 年坏机换新",
       cfg_cta: "锁定此配置并预约演示 →",
+      cfg_g1: "✓ 10 分钟不换号呼转上线",
+      cfg_g2: "✓ 1v1 远程专家包教会",
+      cfg_g3: "✓ 1 年硬件坏机直接换新",
+      cfg_g4: "✓ 深圳直发 / 全球 DHL 达",
       roi_title: "实时回本与降本算账计算器",
       roi_tab_calls: "漏接来电挽回测算",
       roi_tab_fleet: "真机矩阵替代云手机账本",
@@ -1521,16 +1537,90 @@
 
   const CONFIG_TIERS = {
     en: [
-      { id: "starter", name: "Starter Pilot", price: "$599", credits: "20,000 AI Credits", sub: "8+128GB · $0/mo SaaS", modal: "reserve" },
-      { id: "pro", name: "Pro Growth", price: "$899", credits: "35,000 AI Credits", sub: "12+256GB · 1v1 Setup Included", modal: "reserve" },
-      { id: "fleet", name: "Matrix 10-Pack", price: "$4,990", credits: "150,000 AI Credits", sub: "10× Physical Devices ($499 ea)", modal: "reserve" },
-      { id: "agency", name: "Agency Partner", price: "$420/u", credits: "MOQ 10 + 30% Rev-Share", sub: "$450 refundable single demo", modal: "agency" },
+      {
+        id: "starter",
+        name: "Starter Pilot",
+        price: "$599",
+        credits: "20,000 AI Credits (~330 hrs)",
+        shortCredits: "20,000 Credits",
+        sub: "8+128GB · $0/mo SaaS",
+        valueNote: "Value Math: 20,000 credits alone retail at ~$420 (330+ hrs of AI calls) — meaning your dedicated commercial hardware nets out to ~$179.",
+        modal: "reserve",
+      },
+      {
+        id: "pro",
+        name: "Pro Growth",
+        tag: "POPULAR",
+        price: "$899",
+        credits: "35,000 AI Credits (~580 hrs)",
+        shortCredits: "35,000 Credits",
+        sub: "12+256GB · 1v1 Setup + 2 Custom Scripts",
+        valueNote: "Value Math: 35,000 credits (~$735 value) + 1v1 setup & custom scripts included — replaces $500–$1,500/mo SaaS stacks from Week 1.",
+        modal: "reserve",
+      },
+      {
+        id: "fleet",
+        name: "Matrix 10-Pack",
+        price: "$4,990",
+        credits: "150,000 AI Credits Included",
+        shortCredits: "150,000 Credits",
+        sub: "10× Physical Devices ($499 ea)",
+        valueNote: "Fleet TCO Math: 10 cloud phones + proxies burn ~$4,200/yr forever. Own 10 physical silicon phones once and drop Year-2 hardware rent to $0.",
+        modal: "reserve",
+      },
+      {
+        id: "agency",
+        name: "Agency Partner",
+        price: "$420/u",
+        credits: "MOQ 10 + 30% Rev-Share",
+        shortCredits: "MOQ 10 + 30% Share",
+        sub: "$450 refundable single demo",
+        valueNote: "Partner Margin: $420 wholesale + 30% lifetime recurring credit revenue share. Test first with a 100% refundable $450 demo unit.",
+        modal: "agency",
+      },
     ],
     zh: [
-      { id: "starter", name: "官方启航版", price: "¥3,980", credits: "含 20,000 AI 积分", sub: "8+128GB · 零月租买断", modal: "reserve" },
-      { id: "pro", name: "门店热销旗舰版", price: "¥5,980", credits: "含 30,000 AI 积分", sub: "12+256GB · 含 1v1 专家部署", modal: "reserve" },
-      { id: "fleet", name: "跨境防封 10 台装", price: "$4,990", credits: "含 150,000 AI 积分", sub: "折合 $499/台 · 次年零月租", modal: "reserve" },
-      { id: "agency", name: "渠道代理批发", price: "$420/台", credits: "10 台起批 + 30% 分润", sub: "支持 $450 可返还评测样机", modal: "agency" },
+      {
+        id: "starter",
+        name: "官方启航版",
+        price: "¥3,980",
+        credits: "含 20,000 AI 积分（单买值 ¥3,000）",
+        shortCredits: "含 2 万积分",
+        sub: "8+128GB · 折合机身仅 ¥980",
+        valueNote: "价值拆解：按官方 ¥1,500/万积分单买价计算，预装 2 万积分即值 ¥3,000 → 实体商业专机折合仅 ¥980（可打通 330+ 小时 AI 通话）。",
+        modal: "reserve",
+      },
+      {
+        id: "pro",
+        name: "门店热销旗舰版",
+        tag: "主推",
+        price: "¥5,980",
+        credits: "含 30,000 AI 积分（单买值 ¥4,500）",
+        shortCredits: "含 3 万积分",
+        sub: "12+256GB · 折合机身 ¥1,480 + 1v1 包教会",
+        valueNote: "价值拆解：单买 3 万积分官方价即值 ¥4,500 → 12+256GB 旗舰专机折合仅 ¥1,480，另赠 1v1 远程专家部署与深圳店 44.83% 接通 SOP。",
+        modal: "reserve",
+      },
+      {
+        id: "fleet",
+        name: "跨境防封 10 台装",
+        price: "$4,990",
+        credits: "含 150,000 AI 积分",
+        shortCredits: "含 15 万积分",
+        sub: "折合 $499/台 · 次年硬件零月租",
+        valueNote: "矩阵算账：10 台云手机+住宅 IP 每年净烧 $3,600–$4,600 且易封号；一次买断 10 台真机，次年起硬件租金归零，永久拥有资产。",
+        modal: "reserve",
+      },
+      {
+        id: "agency",
+        name: "渠道 / 海外代理批发",
+        price: "$420/台",
+        credits: "10 台起批 + 30% 终身复充分润",
+        shortCredits: "10 台起批 + 30% 分润",
+        sub: "支持 $450 可全额返还评测样机",
+        valueNote: "代理回报：享 $420 批发价差 + 客户后续积分复充 30% 终身管道分成；可先拿 1 台 $450 评测样机实测（满 3 单全额返还）。",
+        modal: "agency",
+      },
     ],
   };
 
@@ -2095,7 +2185,7 @@
         (t) => `
           <button class="cfg-tier-btn ${t.id === state.cfgTier ? "is-active" : ""}" type="button" data-cfg-tier="${t.id}">
             <div class="cfg-tier-top">
-              <strong>${t.name}</strong>
+              <strong>${t.name}${t.tag ? `<span class="cfg-hot-tag">${t.tag}</span>` : ""}</strong>
               <span class="tabular">${t.price}</span>
             </div>
             <div class="cfg-tier-sub">${t.sub}</div>
@@ -2104,13 +2194,20 @@
       )
       .join("");
 
-    document.getElementById("cfgTotalPrice").textContent = activeTier.price;
-    document.getElementById("cfgTotalSub").textContent = `${activeTier.name} · ${activeTier.credits} · ${lang === "zh" ? "零月租买断" : "$0/mo SaaS"}`;
+    const valNote = document.getElementById("cfgValueNote");
+    if (valNote && activeTier.valueNote) valNote.textContent = activeTier.valueNote;
 
-    // Sync floating bottom dock live summary
+    document.getElementById("cfgTotalPrice").textContent = activeTier.price;
+    const sc = activeTier.shortCredits || activeTier.credits;
+    document.getElementById("cfgTotalSub").textContent = `${activeTier.name} · ${sc} · ${lang === "zh" ? "零月租买断" : "$0/mo SaaS"}`;
+
+    // Sync floating bottom dock live summary (concise, zero ellipsis)
     const dockSum = document.getElementById("dockConfigSummary");
     if (dockSum) {
-      dockSum.textContent = `${activeTier.price} · ${finishLabels[lang][state.cfgFinish]} · ${activeTier.credits}`;
+      const shortFinish = lang === "zh"
+        ? { obsidian: "岩黑", ivory: "鎏白", crimson: "嫣红" }[state.cfgFinish]
+        : finishLabels.en[state.cfgFinish];
+      dockSum.textContent = `${activeTier.price} · ${shortFinish} · ${sc}`;
     }
   }
 
@@ -2246,6 +2343,12 @@
     const acTag = document.getElementById("acousticSpeakerTag");
     if (acTag && !state.callPlaying && !state.pttActive) {
       acTag.textContent = state.lang === "zh" ? "就绪 · 点击播放" : "READY · CLICK PLAY";
+    }
+
+    const costKpi = document.getElementById("proofCostKpi");
+    if (costKpi) {
+      costKpi.setAttribute("data-count", state.lang === "zh" ? "98" : "14");
+      costKpi.textContent = state.lang === "zh" ? "~¥98" : "~$14";
     }
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -2456,6 +2559,8 @@
       .map((c) => {
         const feats = c.features[lang].map((f) => `<li>${f}</li>`).join("");
         const btnCls = c.featured ? "btn-primary" : "btn-secondary";
+        const planSummary = `${c.title[lang]} (${c.price}) · ${c.unit[lang]}`.replace(/"/g, "&quot;");
+        const modalKind = c.ctaType === "agency" ? "agency" : "reserve";
         return `
           <div class="price-card ${c.featured ? "is-featured" : ""}">
             <div>
@@ -2465,7 +2570,7 @@
               <div class="price-unit">${c.unit[lang]}</div>
               <ul class="price-features">${feats}</ul>
             </div>
-            <button class="btn-pill ${btnCls}" style="width:100%;" type="button" data-open-modal="${c.ctaType}">${c.cta[lang]}</button>
+            <button class="btn-pill ${btnCls}" style="width:100%;" type="button" data-open-modal="${modalKind}" data-plan-summary="${planSummary}">${c.cta[lang]}</button>
           </div>
         `;
       })
@@ -2492,10 +2597,11 @@
 
         if (dockEl) {
           const pastHero = scrollTop > 680;
+          const pricingSec = document.getElementById("pricing");
           const cfgEl = document.querySelector(".configurator-card");
           const ctaEl = document.querySelector(".cta-banner-section");
-          const inConfigurator = cfgEl
-            ? cfgEl.getBoundingClientRect().top < window.innerHeight - 40 && cfgEl.getBoundingClientRect().bottom > 90
+          const inConfigurator = pricingSec && cfgEl
+            ? pricingSec.getBoundingClientRect().top < window.innerHeight - 80 && cfgEl.getBoundingClientRect().bottom > 80
             : false;
           const inBottomCta = ctaEl
             ? ctaEl.getBoundingClientRect().top < window.innerHeight - 40
@@ -2551,6 +2657,7 @@
               const eased = 1 - Math.pow(1 - t, 4);
               const val = target * eased;
               if (fmt === "pct") el.textContent = `${val.toFixed(2)}%`;
+              else if (fmt === "cost") el.textContent = state.lang === "zh" ? `~¥${Math.round(val)}` : `~$${Math.round(val)}`;
               else if (fmt === "usd") el.textContent = `~$${Math.round(val)}`;
               else el.textContent = Math.round(val).toLocaleString();
               if (t < 1) requestAnimationFrame(step);
@@ -2621,6 +2728,7 @@
     document.getElementById("langToggle").addEventListener("click", () => {
       state.lang = state.lang === "en" ? "zh" : "en";
       state.pricingRegion = state.lang === "zh" ? "china" : "global";
+      state.cfgLang = state.lang === "zh" ? "bilingual" : "en-global";
       applyI18n();
     });
 
@@ -2844,7 +2952,7 @@
       const modalTrig = e.target.closest("[data-open-modal]");
       if (modalTrig) {
         e.preventDefault();
-        openModal(modalTrig.getAttribute("data-open-modal"));
+        openModal(modalTrig.getAttribute("data-open-modal"), modalTrig.getAttribute("data-plan-summary") || "");
       }
     });
 
@@ -2908,9 +3016,11 @@
   if (qLang === "en") {
     state.lang = "en";
     state.pricingRegion = "global";
+    state.cfgLang = "en-global";
   } else if (qLang === "zh") {
     state.lang = "zh";
     state.pricingRegion = "china";
+    state.cfgLang = "bilingual";
   }
 
   const qTheme = urlParams.get("theme");

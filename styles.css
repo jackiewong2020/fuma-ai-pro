@@ -533,7 +533,7 @@ html[data-theme="light"] #themeIconSun {
    ========================================================================== */
 .hero-keynote-section {
   position: relative;
-  padding: 64px 0 68px;
+  padding: 44px 0 60px;
   background-image: var(--ambient-hero);
   text-align: center;
 }
@@ -575,7 +575,7 @@ html[data-theme="light"] #themeIconSun {
 }
 
 .hero-ctas {
-  margin-top: 30px;
+  margin-top: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -583,9 +583,34 @@ html[data-theme="light"] #themeIconSun {
   gap: 14px;
 }
 
+.hero-trust-bar {
+  list-style: none;
+  margin: 18px auto 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+}
+
+.hero-trust-bar li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-trust-bar svg {
+  color: var(--brand-sky);
+  flex-shrink: 0;
+}
+
 .hero-stage-wrap {
-  margin: 42px auto 0;
-  max-width: 1120px;
+  margin: 28px auto 0;
+  max-width: 1060px;
   perspective: 1400px;
 }
 
@@ -1215,11 +1240,17 @@ html[data-theme="light"] .chat-bubble.from-user {
   position: relative;
   width: 246px;
   border-radius: 22px;
-  padding: 8px;
-  background: #080d16;
+  padding: 7px;
+  background: #0d1524;
   border: 1.5px solid rgba(107, 194, 255, 0.28);
   box-shadow: var(--shadow-float);
   transition: border-color 0.2s ease, transform 0.2s var(--ease-out);
+}
+
+html[data-theme="light"] .phone-hardware-frame {
+  background: #ffffff;
+  border-color: rgba(0, 102, 199, 0.22);
+  box-shadow: var(--shadow-card);
 }
 
 .phone-hardware-frame.is-triggered {
@@ -1231,7 +1262,8 @@ html[data-theme="light"] .chat-bubble.from-user {
   width: 100%;
   height: 300px;
   object-fit: cover;
-  border-radius: 14px;
+  object-position: 68% center;
+  border-radius: 15px;
   outline: 1px solid var(--img-outline);
   outline-offset: -1px;
 }
@@ -2985,13 +3017,50 @@ html[data-theme="light"] .map-pin-badge {
   font-size: 15px;
   font-weight: 700;
   color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
-.cfg-tier-top span {
+.cfg-value-note {
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: var(--brand-tonal-bg);
+  color: var(--brand-tonal-text);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.cfg-guarantee-bar {
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+}
+
+.cfg-tier-top > span {
   font-family: var(--font-mono);
   font-size: 14.5px;
   font-weight: 700;
   color: var(--brand-sky);
+  white-space: nowrap;
+}
+
+.cfg-tier-top strong .cfg-hot-tag {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--r-full);
+  background: var(--brand-primary);
+  color: #ffffff;
+  line-height: 1.3;
+  white-space: nowrap;
 }
 
 .cfg-tier-sub {
@@ -3809,7 +3878,14 @@ html[data-theme="light"] .price-card.is-featured {
     margin-top: 8px;
   }
   .hero-keynote-section {
-    padding: 44px 0 48px;
+    padding: 34px 0 44px;
+  }
+  .hero-br {
+    display: none;
+  }
+  .hero-trust-bar {
+    gap: 6px 14px;
+    font-size: 12.5px;
   }
   .hero-float-spec {
     display: none;
